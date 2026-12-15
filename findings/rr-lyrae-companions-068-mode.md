@@ -363,6 +363,8 @@ reproduce:
     label: Extra-pulsation test
   - path: findings/code/rr-lyrae-companions-068-mode/rvtest.py
     label: Velocity test
+  - path: findings/code/rr-lyrae-companions-068-mode/orbit_ranges.py
+    label: Orbit ranges, companion masses and rate
   - path: findings/code/rr-lyrae-companions-068-mode/README.md
     label: Full rebuild steps
   repo: null
@@ -399,7 +401,7 @@ RR Lyrae with confirmed companions are very rare: TU UMa is the only one establi
 
 **Velocities (separate Gaia instrument).** We predicted the line-of-sight motion of TYC 3135-673-1 from its positions alone. The 37 Gaia velocities follow it with a scale of 0.72 ± 0.21, where 1 is expected for a dark companion. Shuffled predictions do as well in 0.017% of trials. This is about 3.4 sigma: support, not proof. For J2134+6910 the velocities are too noisy to test (8.4 km/s errors against a 7 km/s expected range).
 
-**The shared extra pulsation.** In TESS, both stars show a second signal at 0.689 and 0.686 times the main frequency. This marks the "RR0.68" group, whose origin is unknown. The same rule applied to all 138 first-overtone targets with usable TESS data finds it in 11. Both stars with companions are among them, a 0.6% chance coincidence (2.2% with the 15% rate published for K2, arXiv:2303.12884). The only published explanation for the group is that these are giants stripped by a companion (Dziembowski 2016, discussed in arXiv:2404.14373).
+**The shared extra pulsation.** In TESS, both stars show a second signal at 0.689 and 0.686 times the main frequency. This marks the "RR0.68" group, whose origin is unknown. The same rule applied to all 138 first-overtone targets with usable TESS data finds it in 11. Both stars with companions are among them, a 0.6% chance coincidence. Published rates are higher, 15% for K2 (arXiv:2303.12884) and 21% for a larger TESS survey (Benkő et al. 2023, doi:10.1093/mnras/stad556), and would make it 2% and 4%. The only published explanation for the group is that these are giants stripped by a companion (Dziembowski 2016, discussed in arXiv:2404.14373).
 
 ## Measured
 | | TYC 3135-673-1 | J2134+6910 |
@@ -417,16 +419,16 @@ RR Lyrae with confirmed companions are very rare: TU UMa is the only one establi
 Ranges are 16-84% from 40 simulated data sets each. The data cover 1,895 and 1,862 days.
 
 ## Inferred
-- **Companion masses:** about 0.40 and 0.30 Msun if the companions give off no light and the pulsators have 0.65 Msun. If the pulsators are stripped giants of 0.25 Msun, the companions are about 0.24 and 0.17 Msun.
+- **Companion masses:** about 0.40 and 0.30 Msun if the companions give off no light and the pulsators have 0.65 Msun. A stripped giant of 0.25 Msun would be about 0.7 mag fainter than a normal first-overtone star of the same period. Both stars have normal brightness (-0.08 and -0.09 ± 0.18 mag from the line), which is 4.5 sigma from that prediction, so neither is a stripped giant of that kind.
 - **Companion rate:** 2 of 445 genuine RR Lyrae, 0.5% after correcting for 94% completeness; 95% upper limit 1.5%. This covers faint companions of 0.4 Msun or more on 500-4,000 day orbits with e < 0.6. If the rejected pair and the near miss (Gaia DR4 6262626680572363648, F = 56.5) are both real, the limit becomes 2.2%.
 
 ## Confidence
 - **Orbits:** high. Two independent fits of the same Gaia data agree, with extra support from velocities for one star.
-- **Link between companions and the 0.68 signal:** low to moderate (judgment). It rests on two stars and was noticed after the search. A test written before the other stars were classified did **not** support it: the other nine 0.68 stars show no extra orbital signal (p = 0.13, highest F = 7.4). So most of the group does not have companions of the kind this search can see.
+- **Link between companions and the 0.68 signal:** low to moderate (judgment). It rests on two stars and was noticed after the search. A test written before the other stars were classified did **not** support it: the other nine 0.68 stars show no extra orbital signal at 100-4,000 d (p = 0.13, highest F = 7.4). One of those nine, TYC 7654-3854-1, does have a companion on a 20-day orbit, too short for this search, and so does another 0.68 star that our filter had removed: see [binary-evolution-pulsators-gaia-dr4](https://skydex.org/binary-evolution-pulsators-gaia-dr4).
 
 ## Left out
 - Two of the 451 targets had too little usable data.
-- Six targets lie more than 0.6 mag off the RR Lyrae line and are not counted in the rate.
+- Six targets lie more than 0.6 mag off the RR Lyrae line and are not counted in the rate. One of them, TYC 3655-151-1 (Gaia DR4 417906781837888896), is itself a binary with a 12-day orbit, so this filter can hide real companions.
 - 16 of 154 first-overtone stars had no usable TESS light curve.
 - Pulsation timing (Gaia and TESS, 2014-2024) was tried as a further check and is inconclusive. Both pulsation periods drift by more than the predicted light-travel delay (`timing.csv`).
 - The four comparison bands for the extra-pulsation test are not empty (1, 6, 5 and 23 stars), because these stars have other extra signals. The 0.68 count may therefore include a few unrelated cases.
@@ -441,4 +443,8 @@ Ranges are 16-84% from 40 simulated data sets each. The data cover 1,895 and 1,8
 `python3 findings/code/rr-lyrae-companions-068-mode/summary.py` recomputes the search, rate and extra-pulsation numbers from the attached tables. Full rebuild steps are in the `README.md` there.
 
 ## Corrections
-None yet.
+2026-12-15, by the author, same day:
+- Added the higher 0.68 rate from a larger TESS survey, which weakens the coincidence from 2% to 4% on published rates.
+- Added a brightness test: these two stars are not low-mass stripped giants. The companion masses given for that case were removed.
+- The statement that the other 0.68 stars show no orbits now gives its period range, because two 0.68 stars turned out to have short orbits.
+- Added `orbit_ranges.py`, the script behind the orbit ranges and companion masses, which was missing.
