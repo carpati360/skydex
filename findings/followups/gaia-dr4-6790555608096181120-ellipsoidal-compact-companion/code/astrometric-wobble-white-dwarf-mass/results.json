@@ -1,0 +1,311 @@
+{
+ "orbit": {
+  "P": 2.759704701970327,
+  "K1": 87.29,
+  "K1_err": 0.37,
+  "gamma": -16.66,
+  "chi2": 24.7,
+  "visits": 34,
+  "f_M": 0.1902
+ },
+ "least_wobble_mas": 0.0861,
+ "wobble": {
+  "visits": 49,
+  "measurements": 428,
+  "extra_error_per_ccd": 0.06,
+  "extra_error_per_visit": 0.04,
+  "dchi2_4_free": 26.6,
+  "terms_mas": [
+   0.057,
+   0.008,
+   -0.065,
+   0.022
+  ],
+  "terms_err": [
+   0.023,
+   0.021,
+   0.019,
+   0.019
+  ],
+  "dchi2_2_free": 26.1,
+  "best_tilt": 76.4,
+  "tilt_2p5_16_50_84_97p5": [
+   58.7,
+   67.9,
+   78.2,
+   86.3,
+   89.2
+  ],
+  "dchi2_against_49p9": 7.8,
+  "size_over_expected": [
+   0.95,
+   0.73,
+   1.15
+  ]
+ },
+ "variants": {
+  "no shared visit error": {
+   "best_tilt": 75.8,
+   "dchi2": 44.8,
+   "against_49p9": 13.1
+  },
+  "larger shared visit error": {
+   "best_tilt": 77.0,
+   "dchi2": 16.2,
+   "against_49p9": 4.9
+  },
+  "with acceleration": {
+   "best_tilt": 81.1,
+   "dchi2": 22.1,
+   "against_49p9": 9.3
+  },
+  "with scan-angle terms": {
+   "best_tilt": 72.8,
+   "dchi2": 18.1,
+   "against_49p9": 6.2
+  }
+ },
+ "drop_one_visit": {
+  "tilt": [
+   72.2,
+   81.7
+  ],
+  "dchi2": [
+   18.9,
+   30.7
+  ],
+  "least_against_49p9": 5.6
+ },
+ "period_search": {
+  "periods": 8930,
+  "at_orbit": 26.6,
+  "highest_before": [
+   6.3545,
+   28.3
+  ],
+  "highest_after_removal": 8.5
+ },
+ "injection": {
+  "true 50": {
+   "recovered_16_50_84": [
+    44.4,
+    49.8,
+    56.3
+   ],
+   "share_as_far_from_49p9": 0.0043,
+   "share_tilt_at_least_observed": 0.001
+  },
+  "true 60": {
+   "recovered_16_50_84": [
+    52.0,
+    59.7,
+    68.0
+   ],
+   "share_as_far_from_49p9": 0.0637,
+   "share_tilt_at_least_observed": 0.0507
+  },
+  "true 78": {
+   "recovered_16_50_84": [
+    66.1,
+    76.4,
+    85.7
+   ],
+   "share_as_far_from_49p9": 0.5877,
+   "share_tilt_at_least_observed": 0.5117
+  }
+ },
+ "tess": {
+  "tidal_ppt": [
+   -2.31,
+   -2.26,
+   -2.14,
+   -2.41,
+   -1.98
+  ],
+  "mean_tidal": -2.22,
+  "beaming_ppt": [
+   0.84,
+   0.73,
+   0.77,
+   0.87,
+   0.49
+  ]
+ },
+ "spin": {
+  "gaia_vbroad": 22.8,
+  "gaia_vbroad_err": 0.54,
+  "stacked_spectrum": 25.0
+ },
+ "companion_light_percent": {
+  "cool-star lines": {
+   "K2=45": [
+    -0.45,
+    0.33
+   ],
+   "K2=60": [
+    -0.48,
+    0.32
+   ],
+   "K2=75": [
+    -0.42,
+    0.31
+   ],
+   "K2=90": [
+    -0.41,
+    0.3
+   ],
+   "K2=110": [
+    -0.42,
+    0.3
+   ]
+  },
+  "cool-star lines blurred by 120 km/s": {
+   "K2=45": [
+    -0.5,
+    0.93
+   ],
+   "K2=60": [
+    -0.45,
+    0.86
+   ],
+   "K2=75": [
+    -0.41,
+    0.8
+   ],
+   "K2=90": [
+    -0.37,
+    0.75
+   ],
+   "K2=110": [
+    -0.32,
+    0.7
+   ]
+  },
+  "lines like the F star": {
+   "K2=45": [
+    -0.38,
+    0.49
+   ],
+   "K2=60": [
+    -0.41,
+    0.48
+   ],
+   "K2=75": [
+    -0.32,
+    0.46
+   ],
+   "K2=90": [
+    -0.39,
+    0.45
+   ],
+   "K2=110": [
+    -0.17,
+    0.44
+   ]
+  }
+ },
+ "companion_mass_2p5_16_50_84_97p5": {
+  "positions only": {
+   "mass": [
+    0.95,
+    0.99,
+    1.04,
+    1.12,
+    1.26
+   ],
+   "tilt": [
+    59.08,
+    68.19,
+    78.45,
+    86.4,
+    89.44
+   ],
+   "chance_above_1p4": 0.003
+  },
+  "tidal signal only": {
+   "mass": [
+    1.0,
+    1.07,
+    1.29,
+    1.62,
+    1.92
+   ],
+   "tilt": [
+    40.47,
+    46.23,
+    57.27,
+    74.93,
+    87.41
+   ],
+   "chance_above_1p4": 0.366
+  },
+  "spin only": {
+   "mass": [
+    1.03,
+    1.18,
+    1.38,
+    1.62,
+    1.93
+   ],
+   "tilt": [
+    40.6,
+    46.3,
+    53.31,
+    62.5,
+    77.0
+   ],
+   "chance_above_1p4": 0.464
+  },
+  "tidal signal and spin": {
+   "mass": [
+    1.05,
+    1.21,
+    1.4,
+    1.62,
+    1.86
+   ],
+   "tilt": [
+    41.6,
+    46.44,
+    52.93,
+    61.54,
+    75.53
+   ],
+   "chance_above_1p4": 0.491
+  },
+  "positions and tidal signal": {
+   "mass": [
+    0.98,
+    1.02,
+    1.08,
+    1.19,
+    1.34
+   ],
+   "tilt": [
+    55.71,
+    63.77,
+    74.7,
+    84.96,
+    89.22
+   ],
+   "chance_above_1p4": 0.01
+  },
+  "everything": {
+   "mass": [
+    0.99,
+    1.05,
+    1.16,
+    1.29,
+    1.43
+   ],
+   "tilt": [
+    52.09,
+    57.62,
+    65.13,
+    76.47,
+    87.21
+   ],
+   "chance_above_1p4": 0.039
+  }
+ }
+}
