@@ -1,0 +1,302 @@
+{
+ "vbroad": {
+  "visits": 44,
+  "valid": 0,
+  "median": 28.139934539794922,
+  "p16_p84": [
+   3.8,
+   64.9
+  ]
+ },
+ "orbit": {
+  "P": 8.261969460192097,
+  "K1": 105.59245494215303,
+  "gamma": 1.892056625796259,
+  "rms": 6.452652577310964
+ },
+ "tess_c2_ppt": [
+  -47.7,
+  -58.1,
+  -47.0
+ ],
+ "tess_c3_ppt": [
+  -3.1,
+  -4.0,
+  -4.5
+ ],
+ "tess_c2_mean": -50.915194527217864,
+ "tess_once_per_orbit_ppt": [
+  8.5,
+  43.3,
+  35.0
+ ],
+ "gaia": {
+  "g": {
+   "c2": -55.2,
+   "err": 5.1,
+   "scatter": 38.6,
+   "n": 114
+  },
+  "bp": {
+   "c2": -61.0,
+   "err": 6.3,
+   "scatter": 44.9,
+   "n": 102
+  },
+  "rp": {
+   "c2": -49.0,
+   "err": 4.9,
+   "scatter": 34.5,
+   "n": 99
+  }
+ },
+ "f_M": 1.0078221985780282,
+ "published_star": {
+  "i=90 R=6.08": {
+   "M2": 2.51,
+   "lobe_filling": 0.67,
+   "tess_c2": -25.8
+  },
+  "i=90 R=7.0": {
+   "M2": 2.51,
+   "lobe_filling": 0.77,
+   "tess_c2": -41.1
+  },
+  "i=60 R=6.08": {
+   "M2": 3.25,
+   "lobe_filling": 0.68,
+   "tess_c2": -21.1
+  },
+  "i=60 R=7.0": {
+   "M2": 3.25,
+   "lobe_filling": 0.78,
+   "tess_c2": -33.6
+  },
+  "i=52.9 R=6.08": {
+   "M2": 3.8,
+   "lobe_filling": 0.68,
+   "tess_c2": -18.7
+  },
+  "i=52.9 R=7.0": {
+   "M2": 3.8,
+   "lobe_filling": 0.78,
+   "tess_c2": -29.8
+  }
+ },
+ "spin_check": {
+  "6322546250349960064": {
+   "gaia": 35.1,
+   "mine": 38.9,
+   "line_depth": 0.73
+  },
+  "2885015058409883136": {
+   "gaia": 30.0,
+   "mine": 37.3,
+   "line_depth": 0.77
+  },
+  "5266088852223008512": {
+   "gaia": 41.1,
+   "mine": 52.4,
+   "line_depth": 0.79
+  }
+ },
+ "spin": {
+  "vsini": 26.4,
+  "bootstrap_mean": 26.1,
+  "bootstrap_sd": 4.1,
+  "line_depth": 0.55,
+  "line_depth_sd": 0.01
+ },
+ "second_star": {
+  "5620089711849774080": {
+   "visits": 44,
+   "light_ratio": 0.15,
+   "formal_error": 0.02,
+   "formal_sigma": 7.36,
+   "highest_anywhere": 7.36,
+   "at_offset": 0,
+   "scatter_off_peak": 1.94
+  },
+  "1788540281748282112": {
+   "visits": 40,
+   "light_ratio": 0.049,
+   "formal_error": 0.027,
+   "formal_sigma": 1.85,
+   "highest_anywhere": 2.83,
+   "at_offset": 180,
+   "scatter_off_peak": 1.25
+  },
+  "2909188268223437312": {
+   "visits": 54,
+   "light_ratio": 0.059,
+   "formal_error": 0.024,
+   "formal_sigma": 2.44,
+   "highest_anywhere": 2.58,
+   "at_offset": -75,
+   "scatter_off_peak": 0.81
+  },
+  "4549434388780555008": {
+   "visits": 62,
+   "light_ratio": 0.002,
+   "formal_error": 0.024,
+   "formal_sigma": 0.09,
+   "highest_anywhere": 2.14,
+   "at_offset": 45,
+   "scatter_off_peak": 0.84
+  },
+  "4585290729974164992": {
+   "visits": 65,
+   "light_ratio": 0.012,
+   "formal_error": 0.016,
+   "formal_sigma": 0.75,
+   "highest_anywhere": 3.41,
+   "at_offset": 45,
+   "scatter_off_peak": 1.23
+  },
+  "5415458572008488320": {
+   "visits": 54,
+   "light_ratio": 0.047,
+   "formal_error": 0.017,
+   "formal_sigma": 2.76,
+   "highest_anywhere": 3.27,
+   "at_offset": -15,
+   "scatter_off_peak": 1.3
+  },
+  "5530860490659487488": {
+   "visits": 46,
+   "light_ratio": 0.094,
+   "formal_error": 0.023,
+   "formal_sigma": 4.09,
+   "highest_anywhere": 6.23,
+   "at_offset": -30,
+   "scatter_off_peak": 1.94
+  },
+  "5577168660545076736": {
+   "visits": 48,
+   "light_ratio": 0.008,
+   "formal_error": 0.016,
+   "formal_sigma": 0.51,
+   "highest_anywhere": 1.64,
+   "at_offset": -90,
+   "scatter_off_peak": 0.73
+  }
+ },
+ "eight_extreme_visits": {
+  "K2=20": [
+   0.212,
+   0.037
+  ],
+  "K2=35": [
+   0.208,
+   0.036
+  ],
+  "K2=105": [
+   0.153,
+   0.035
+  ]
+ },
+ "masses_95pc": {
+  "dark companion, spin not used": {
+   "giant": [
+    0.46,
+    0.87,
+    1.47
+   ],
+   "companion": [
+    1.95,
+    2.65,
+    5.62
+   ],
+   "radius": [
+    5.48,
+    6.44,
+    7.52
+   ],
+   "inclination": [
+    37.25,
+    63.36,
+    88.69
+   ],
+   "lobe_filling": [
+    0.77,
+    0.85,
+    0.99
+   ],
+   "K2": [
+    10.01,
+    36.36,
+    59.45
+   ],
+   "chance_giant_above_1p38": 0.0486,
+   "chance_companion_above_3": 0.35
+  },
+  "dark companion, spin 26+-5 km/s": {
+   "giant": [
+    0.42,
+    0.69,
+    1.08
+   ],
+   "companion": [
+    1.98,
+    3.49,
+    6.16
+   ],
+   "radius": [
+    5.38,
+    6.2,
+    7.34
+   ],
+   "inclination": [
+    35.84,
+    48.33,
+    82.69
+   ],
+   "lobe_filling": [
+    0.79,
+    0.91,
+    0.99
+   ],
+   "K2": [
+    8.97,
+    21.26,
+    43.89
+   ],
+   "chance_giant_above_1p38": 0.0007,
+   "chance_companion_above_3": 0.66
+  },
+  "companion gives 35% of giant's light, spin 26+-5": {
+   "giant": [
+    0.26,
+    0.42,
+    0.68
+   ],
+   "companion": [
+    1.75,
+    2.47,
+    4.06
+   ],
+   "radius": [
+    4.6,
+    5.39,
+    6.41
+   ],
+   "inclination": [
+    42.24,
+    55.97,
+    71.57
+   ],
+   "lobe_filling": [
+    0.84,
+    0.92,
+    0.99
+   ],
+   "K2": [
+    8.59,
+    18.23,
+    30.98
+   ],
+   "chance_giant_above_1p38": 0.0,
+   "chance_companion_above_3": 0.24
+  }
+ }
+}
