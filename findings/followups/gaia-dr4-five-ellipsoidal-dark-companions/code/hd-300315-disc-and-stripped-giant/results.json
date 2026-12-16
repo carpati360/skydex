@@ -1,0 +1,615 @@
+{
+ "orbit": {
+  "P": 31.0986,
+  "K1": 82.48,
+  "K1_err": 0.54,
+  "gamma": 11.99,
+  "visits": 27,
+  "chi2": 46.0,
+  "f_M": 1.808
+ },
+ "emission": {
+  "5307730209442216192": {
+   "visits": 27,
+   "strength_percent": 11.2,
+   "error": 0.3,
+   "sigma": 40.2
+  },
+  "6790555608096181120": {
+   "visits": 34,
+   "strength_percent": 0.1,
+   "error": 0.3,
+   "sigma": 0.5
+  },
+  "5620089711849774080": {
+   "visits": 44,
+   "strength_percent": -2.5,
+   "error": 0.6,
+   "sigma": -4.2
+  },
+  "1788540281748282112": {
+   "visits": 40,
+   "strength_percent": -2.6,
+   "error": 1.3,
+   "sigma": -2.0
+  },
+  "2909188268223437312": {
+   "visits": 54,
+   "strength_percent": -2.0,
+   "error": 1.0,
+   "sigma": -2.1
+  },
+  "4549434388780555008": {
+   "visits": 62,
+   "strength_percent": -0.1,
+   "error": 0.9,
+   "sigma": -0.1
+  },
+  "5415458572008488320": {
+   "visits": 54,
+   "strength_percent": -2.1,
+   "error": 0.7,
+   "sigma": -2.8
+  },
+  "5530860490659487488": {
+   "visits": 46,
+   "strength_percent": 0.6,
+   "error": 0.7,
+   "sigma": 0.9
+  },
+  "5577168660545076736": {
+   "visits": 48,
+   "strength_percent": 0.5,
+   "error": 1.0,
+   "sigma": 0.5
+  }
+ },
+ "speeds_km_s": {
+  "columns": "giant, disc",
+  "all_lines": [
+   77.6,
+   8.3
+  ],
+  "calcium_left_out": [
+   77.5,
+   8.7
+  ],
+  "even_visits": [
+   77.1,
+   7.4
+  ],
+  "odd_visits": [
+   77.9,
+   12.1
+  ],
+  "recovered_from_fake_data": {
+   "true 78, 10": [
+    78.7,
+    10.4
+   ],
+   "true 82.5, 5": [
+    82.5,
+    4.9
+   ]
+  },
+  "adopted": {
+   "giant": [
+    77.5,
+    1.0
+   ],
+   "disc": [
+    8.5,
+    3.0
+   ]
+  },
+  "f_M": 1.5,
+  "f_M_with_gaia_velocities": 1.81
+ },
+ "raw_excess_percent": {
+  "giant receding, gas at -160 to -80 km/s": [
+   [
+    9.5,
+    0.5
+   ],
+   [
+    3.4,
+    0.5
+   ],
+   [
+    4.0,
+    0.4
+   ]
+  ],
+  "giant approaching, gas at +80 to +160 km/s": [
+   [
+    -5.9,
+    0.6
+   ],
+   [
+    -1.4,
+    0.6
+   ],
+   [
+    3.1,
+    0.6
+   ]
+  ]
+ },
+ "wing_asymmetry": {
+  "chi2": 4014,
+  "pixels": 799,
+  "columns": "receding minus approaching, % of continuum, at -240..-160 and +160..+240 km/s from the giant",
+  "850.036": [
+   11.5,
+   -9.0
+  ],
+  "854.444": [
+   15.5,
+   -14.2
+  ],
+  "866.452": [
+   14.8,
+   -14.7
+  ]
+ },
+ "emission_at_corrected_speed": {
+  "strength_percent": 13.2,
+  "error": 0.3,
+  "sigma": 44.8
+ },
+ "profile": {
+  "columns": "for each line: mean at +-(80..140), mean within +-40 km/s, % of starlight",
+  "adopted": [
+   [
+    12.4,
+    10.8
+   ],
+   [
+    18.2,
+    17.4
+   ],
+   [
+    16.5,
+    15.7
+   ]
+  ],
+  "giant 1 km/s slower": [
+   [
+    12.5,
+    11.1
+   ],
+   [
+    18.5,
+    18.0
+   ],
+   [
+    16.8,
+    16.2
+   ]
+  ],
+  "giant 1 km/s faster": [
+   [
+    12.3,
+    10.4
+   ],
+   [
+    17.9,
+    16.9
+   ],
+   [
+    16.3,
+    15.2
+   ]
+  ],
+  "even visits": [
+   [
+    12.8,
+    11.0
+   ],
+   [
+    18.3,
+    17.7
+   ],
+   [
+    17.2,
+    16.6
+   ]
+  ],
+  "odd visits": [
+   [
+    12.0,
+    10.6
+   ],
+   [
+    18.1,
+    17.3
+   ],
+   [
+    15.7,
+    14.7
+   ]
+  ]
+ },
+ "fake_disc_tests": {
+  "columns": "emission % at -200, -100, 0, 100, 200 km/s",
+  "real": [
+   7.7,
+   19.3,
+   17.7,
+   19.3,
+   8.5
+  ],
+  "no emission": [
+   -0.2,
+   -0.6,
+   -0.5,
+   0.0,
+   -0.1
+  ],
+  "single peak": [
+   3.1,
+   9.4,
+   14.4,
+   9.4,
+   2.8
+  ],
+  "two peaks": [
+   8.4,
+   15.9,
+   13.1,
+   14.9,
+   6.1
+  ]
+ },
+ "wobble": {
+  "visits": 89,
+  "measurements": 781,
+  "noise_without_orbit": [
+   0.06,
+   0.07
+  ],
+  "noise_with_orbit": [
+   0.06,
+   0.0
+  ],
+  "gain_in_2lnL": 133.9,
+  "best_period_from_positions_alone": 31.12,
+  "tilt_if_companion_gives_no_light": {
+   "parallax 0.443": [
+    46.37,
+    52.63,
+    60.37
+   ],
+   "parallax 0.5": [
+    52.63,
+    58.71,
+    65.72
+   ]
+  }
+ },
+ "gaia_brightness": {
+  "g": {
+   "tidal_ppt": -46.8,
+   "err": 0.5,
+   "scatter_ppt": 3.5,
+   "strongest_long_cycle": [
+    607,
+    2.9
+   ]
+  },
+  "bp": {
+   "tidal_ppt": -50.9,
+   "err": 0.8,
+   "scatter_ppt": 5.4,
+   "strongest_long_cycle": [
+    143,
+    4.3
+   ]
+  },
+  "rp": {
+   "tidal_ppt": -41.9,
+   "err": 0.8,
+   "scatter_ppt": 5.3,
+   "strongest_long_cycle": [
+    98,
+    2.6
+   ]
+  }
+ },
+ "tess_tidal_ppt": [
+  -40.3,
+  -44.9,
+  -46.6,
+  -47.7
+ ],
+ "masses_95pc": {
+  "without the disc speed": {
+   "giant": [
+    0.32,
+    0.8,
+    1.63
+   ],
+   "companion": [
+    3.56,
+    5.03,
+    7.21
+   ],
+   "tilt": [
+    39.34,
+    48.19,
+    58.3
+   ],
+   "lobe_filling": [
+    0.79,
+    0.89,
+    0.99
+   ],
+   "companion_light_fraction": [
+    0.01,
+    0.13,
+    0.29
+   ],
+   "radius": [
+    11.83,
+    15.73,
+    19.44
+   ],
+   "chance_companion_above_3": 1.0,
+   "chance_companion_above_5": 0.471,
+   "chance_giant_above_3": 1.6e-06,
+   "samples": 3223
+  },
+  "with the disc speed": {
+   "giant": [
+    0.32,
+    0.62,
+    1.03
+   ],
+   "companion": [
+    3.57,
+    5.21,
+    7.43
+   ],
+   "tilt": [
+    38.86,
+    45.56,
+    54.92
+   ],
+   "lobe_filling": [
+    0.82,
+    0.92,
+    0.99
+   ],
+   "companion_light_fraction": [
+    0.04,
+    0.17,
+    0.3
+   ],
+   "radius": [
+    11.73,
+    14.72,
+    18.11
+   ],
+   "chance_companion_above_3": 1.0,
+   "chance_companion_above_5": 0.544,
+   "chance_giant_above_3": 2.4e-18,
+   "samples": 1968
+  },
+  "with the disc speed, companion light under 5%": {
+   "giant": [
+    0.4,
+    0.61,
+    1.01
+   ],
+   "companion": [
+    3.2,
+    4.11,
+    5.35
+   ],
+   "tilt": [
+    45.86,
+    51.68,
+    58.87
+   ],
+   "lobe_filling": [
+    0.78,
+    0.85,
+    0.93
+   ],
+   "companion_light_fraction": [
+    0.0,
+    0.03,
+    0.05
+   ],
+   "radius": [
+    11.57,
+    13.69,
+    16.84
+   ],
+   "chance_companion_above_3": 0.99,
+   "chance_companion_above_5": 0.072,
+   "chance_giant_above_3": 2.7e-18,
+   "samples": 286
+  },
+  "all but the spin": {
+   "giant": [
+    0.25,
+    0.52,
+    0.96
+   ],
+   "companion": [
+    3.56,
+    5.16,
+    7.4
+   ],
+   "tilt": [
+    38.41,
+    45.27,
+    54.6
+   ],
+   "lobe_filling": [
+    0.81,
+    0.92,
+    0.99
+   ],
+   "companion_light_fraction": [
+    0.04,
+    0.18,
+    0.31
+   ],
+   "radius": [
+    10.98,
+    13.86,
+    17.61
+   ],
+   "chance_companion_above_3": 1.0,
+   "chance_companion_above_5": 0.522,
+   "chance_giant_above_3": 1.6e-18,
+   "samples": 2530
+  },
+  "all but the tidal signal": {
+   "giant": [
+    0.31,
+    0.65,
+    1.39
+   ],
+   "companion": [
+    3.3,
+    5.36,
+    10.55
+   ],
+   "tilt": [
+    33.97,
+    45.08,
+    56.62
+   ],
+   "lobe_filling": [
+    0.66,
+    0.9,
+    1.0
+   ],
+   "companion_light_fraction": [
+    0.02,
+    0.18,
+    0.36
+   ],
+   "radius": [
+    11.39,
+    14.48,
+    17.89
+   ],
+   "chance_companion_above_3": 0.99,
+   "chance_companion_above_5": 0.566,
+   "chance_giant_above_3": 5.1e-05,
+   "samples": 11196
+  },
+  "all but the radius": {
+   "giant": [
+    0.24,
+    0.61,
+    1.25
+   ],
+   "companion": [
+    3.21,
+    5.17,
+    8.04
+   ],
+   "tilt": [
+    38.48,
+    45.72,
+    56.82
+   ],
+   "lobe_filling": [
+    0.79,
+    0.92,
+    1.0
+   ],
+   "companion_light_fraction": [
+    0.02,
+    0.17,
+    0.3
+   ],
+   "radius": [
+    10.05,
+    14.57,
+    19.86
+   ],
+   "chance_companion_above_3": 0.99,
+   "chance_companion_above_5": 0.52,
+   "chance_giant_above_3": 5.8e-08,
+   "samples": 2670
+  },
+  "all but the wobble": {
+   "giant": [
+    0.16,
+    0.38,
+    0.97
+   ],
+   "companion": [
+    1.85,
+    2.95,
+    7.91
+   ],
+   "tilt": [
+    38.0,
+    60.02,
+    88.08
+   ],
+   "lobe_filling": [
+    0.8,
+    0.9,
+    0.99
+   ],
+   "companion_light_fraction": [
+    0.03,
+    0.39,
+    0.59
+   ],
+   "radius": [
+    9.22,
+    12.31,
+    17.77
+   ],
+   "chance_companion_above_3": 0.49,
+   "chance_companion_above_5": 0.156,
+   "chance_giant_above_3": 4.7e-16,
+   "samples": 20972
+  },
+  "disc speed, wobble and velocities only": {
+   "giant": [
+    0.15,
+    0.5,
+    1.6
+   ],
+   "companion": [
+    2.94,
+    5.29,
+    12.78
+   ],
+   "tilt": [
+    31.42,
+    44.39,
+    57.52
+   ],
+   "lobe_filling": [
+    0.51,
+    0.75,
+    0.99
+   ],
+   "companion_light_fraction": [
+    0.02,
+    0.2,
+    0.41
+   ],
+   "radius": [
+    6.39,
+    11.2,
+    18.74
+   ],
+   "chance_companion_above_3": 0.97,
+   "chance_companion_above_5": 0.536,
+   "chance_giant_above_3": 0.00032,
+   "samples": 44792
+  }
+ }
+}

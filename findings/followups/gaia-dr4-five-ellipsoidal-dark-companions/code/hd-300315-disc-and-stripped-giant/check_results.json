@@ -1,0 +1,136 @@
+{
+ "giant_speed_km_s": {
+  "Gaia's velocities": 82.7,
+  "no calcium lines": 77.1,
+  "no calcium lines, even visits": 76.7,
+  "no calcium lines, odd visits": 77.4,
+  "851.3-853 nm only": 82.3,
+  "856-861 nm only": 76.9,
+  "861-864.8 nm only": 77.1,
+  "867.3-869 nm only": 77.0,
+  "fake data, true 72": 71.6,
+  "fake data, true 77.5": 77.6,
+  "fake data, true 82.5": 83.2
+ },
+ "wobble": {
+  "visits": 89,
+  "best_periods_and_gain": [
+   [
+    31.12,
+    61.4
+   ],
+   [
+    46.17,
+    55.8
+   ],
+   [
+    18.69,
+    39.3
+   ],
+   [
+    12.13,
+    33.2
+   ]
+  ],
+  "size_mas": [
+   0.101,
+   0.117,
+   0.133
+  ],
+  "tilt_deg": [
+   27,
+   50,
+   67
+  ],
+  "timing_offset_from_velocities_days": 0.3,
+  "timing_95pc_days": [
+   -2.1,
+   2.9
+  ],
+  "chi2": {
+   "no_orbit": 323.5,
+   "timing_from_velocities": 83.5,
+   "free_timing": 83.3
+  }
+ },
+ "masses_95pc": {
+  "everything": {
+   "giant": [
+    0.29,
+    0.54,
+    0.93
+   ],
+   "companion": [
+    3.13,
+    4.4,
+    6.44
+   ],
+   "samples": 2170
+  },
+  "giant speed 72": {
+   "giant": [
+    0.29,
+    0.53,
+    0.93
+   ],
+   "companion": [
+    2.77,
+    3.9,
+    5.73
+   ],
+   "samples": 1751
+  },
+  "giant speed 82.5": {
+   "giant": [
+    0.29,
+    0.55,
+    0.93
+   ],
+   "companion": [
+    3.5,
+    4.91,
+    7.17
+   ],
+   "samples": 2464
+  },
+  "without the wobble": {
+   "giant": [
+    0.18,
+    0.38,
+    0.91
+   ],
+   "companion": [
+    1.85,
+    2.96,
+    7.21
+   ],
+   "samples": 95493
+  },
+  "without the tidal signal": {
+   "giant": [
+    0.28,
+    0.58,
+    1.23
+   ],
+   "companion": [
+    2.86,
+    4.61,
+    9.19
+   ],
+   "samples": 2710
+  },
+  "without the gas speed": {
+   "giant": [
+    0.3,
+    0.74,
+    1.56
+   ],
+   "companion": [
+    3.11,
+    4.35,
+    6.27
+   ],
+   "samples": 3817
+  }
+ }
+}
