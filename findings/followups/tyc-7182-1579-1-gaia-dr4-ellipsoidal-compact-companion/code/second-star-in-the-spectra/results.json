@@ -1,0 +1,1010 @@
+{
+ "orbit": {
+  "P": 41.9842,
+  "P_err": 0.0017,
+  "K1_gaia_velocities": 64.27,
+  "K1_err": 0.15,
+  "visits": 71,
+  "chi2": 105.4,
+  "line_width": 15.9,
+  "valid_line_widths": 62
+ },
+ "second_star": {
+  "5422232525706184192": {
+   "kind": "target",
+   "visits": 71,
+   "signal_to_noise": 16.7,
+   "K1": 64.2,
+   "all visits": {
+    "sigma": 20.6,
+    "K2": 25.6,
+    "light": 0.07
+   },
+   "giant moving fast only": {
+    "sigma": 16.3,
+    "K2": 23.1,
+    "light": 0.071
+   }
+  },
+  "423427738955239936": {
+   "kind": "bright giant",
+   "visits": 47,
+   "signal_to_noise": 33.1,
+   "K1": 35.5,
+   "all visits": {
+    "sigma": -0.1,
+    "K2": -30.0,
+    "light": -0.002
+   },
+   "giant moving fast only": {
+    "sigma": 1.8,
+    "K2": 80.0,
+    "light": 0.005
+   }
+  },
+  "844176650958726144": {
+   "kind": "bright giant",
+   "visits": 54,
+   "signal_to_noise": 29.6,
+   "K1": 51.5,
+   "all visits": {
+    "sigma": 16.9,
+    "K2": 51.3,
+    "light": 0.035
+   },
+   "giant moving fast only": {
+    "sigma": 8.7,
+    "K2": 38.5,
+    "light": 0.03
+   }
+  },
+  "486148348965519360": {
+   "kind": "bright giant",
+   "visits": 62,
+   "signal_to_noise": 23.3,
+   "K1": 35.7,
+   "all visits": {
+    "sigma": 13.5,
+    "K2": 42.3,
+    "light": 0.049
+   },
+   "giant moving fast only": {
+    "sigma": 10.6,
+    "K2": 43.9,
+    "light": 0.048
+   }
+  },
+  "1272856855736663040": {
+   "kind": "bright giant",
+   "visits": 56,
+   "signal_to_noise": 21.3,
+   "K1": 42.0,
+   "all visits": {
+    "sigma": 28.8,
+    "K2": 43.8,
+    "light": 0.122
+   },
+   "giant moving fast only": {
+    "sigma": 24.1,
+    "K2": 43.7,
+    "light": 0.12
+   }
+  },
+  "450207237998808064": {
+   "kind": "bright giant",
+   "visits": 72,
+   "signal_to_noise": 22.3,
+   "K1": 39.1,
+   "all visits": {
+    "sigma": 5.3,
+    "K2": 80.0,
+    "light": 0.018
+   },
+   "giant moving fast only": {
+    "sigma": 4.5,
+    "K2": 80.0,
+    "light": 0.021
+   }
+  },
+  "5345306191114022272": {
+   "kind": "bright giant",
+   "visits": 41,
+   "signal_to_noise": 23.3,
+   "K1": 52.3,
+   "all visits": {
+    "sigma": 3.2,
+    "K2": 80.0,
+    "light": 0.014
+   },
+   "giant moving fast only": {
+    "sigma": 6.1,
+    "K2": 78.4,
+    "light": 0.034
+   }
+  },
+  "6790555608096181120": {
+   "kind": "faint or other",
+   "visits": 34,
+   "signal_to_noise": 19.5,
+   "K1": 87.3,
+   "all visits": {
+    "sigma": -0.3,
+    "K2": -30.0,
+    "light": -0.002
+   },
+   "giant moving fast only": {
+    "sigma": -0.3,
+    "K2": 75.1,
+    "light": -0.002
+   }
+  },
+  "5620089711849774080": {
+   "kind": "faint or other",
+   "visits": 44,
+   "signal_to_noise": 6.1,
+   "K1": 106.2,
+   "all visits": {
+    "sigma": 7.4,
+    "K2": 19.0,
+    "light": 0.15
+   },
+   "giant moving fast only": {
+    "sigma": 6.3,
+    "K2": 17.1,
+    "light": 0.161
+   }
+  },
+  "1788540281748282112": {
+   "kind": "faint or other",
+   "visits": 40,
+   "signal_to_noise": 5.1,
+   "K1": 47.0,
+   "all visits": {
+    "sigma": 2.7,
+    "K2": 42.8,
+    "light": 0.064
+   },
+   "giant moving fast only": {
+    "sigma": 1.6,
+    "K2": 69.5,
+    "light": 0.045
+   }
+  },
+  "2909188268223437312": {
+   "kind": "faint or other",
+   "visits": 54,
+   "signal_to_noise": 5.3,
+   "K1": 52.5,
+   "all visits": {
+    "sigma": 4.0,
+    "K2": 54.4,
+    "light": 0.084
+   },
+   "giant moving fast only": {
+    "sigma": 2.6,
+    "K2": 53.0,
+    "light": 0.069
+   }
+  },
+  "4549434388780555008": {
+   "kind": "faint or other",
+   "visits": 62,
+   "signal_to_noise": 4.5,
+   "K1": 55.9,
+   "all visits": {
+    "sigma": 1.4,
+    "K2": 50.2,
+    "light": 0.03
+   },
+   "giant moving fast only": {
+    "sigma": 0.9,
+    "K2": -26.5,
+    "light": 0.035
+   }
+  },
+  "5415458572008488320": {
+   "kind": "faint or other",
+   "visits": 54,
+   "signal_to_noise": 7.6,
+   "K1": 56.7,
+   "all visits": {
+    "sigma": 3.7,
+    "K2": 52.8,
+    "light": 0.053
+   },
+   "giant moving fast only": {
+    "sigma": 3.8,
+    "K2": 53.3,
+    "light": 0.064
+   }
+  },
+  "5530860490659487488": {
+   "kind": "faint or other",
+   "visits": 46,
+   "signal_to_noise": 8.2,
+   "K1": 63.4,
+   "all visits": {
+    "sigma": 4.4,
+    "K2": 14.1,
+    "light": 0.102
+   },
+   "giant moving fast only": {
+    "sigma": 4.8,
+    "K2": 14.1,
+    "light": 0.14
+   }
+  },
+  "5577168660545076736": {
+   "kind": "faint or other",
+   "visits": 48,
+   "signal_to_noise": 7.1,
+   "K1": 47.0,
+   "all visits": {
+    "sigma": 0.8,
+    "K2": 31.3,
+    "light": 0.011
+   },
+   "giant moving fast only": {
+    "sigma": 1.0,
+    "K2": 33.9,
+    "light": 0.018
+   }
+  }
+ },
+ "giant_speed": {
+  "all": 65.36,
+  "without calcium lines": 65.44,
+  "even visits": 65.41,
+  "odd visits": 65.52,
+  "first half": 65.35,
+  "second half": 65.57
+ },
+ "giant_speed_adopted": [
+  65.4,
+  0.5
+ ],
+ "second_star_subsets": {
+  "all": {
+   "sigma": 24.6,
+   "K2": 17.8,
+   "light": 0.085
+  },
+  "without calcium lines": {
+   "sigma": 4.8,
+   "K2": 9.5,
+   "light": 0.056
+  },
+  "even visits": {
+   "sigma": 16.9,
+   "K2": 18.5,
+   "light": 0.08
+  },
+  "odd visits": {
+   "sigma": 17.6,
+   "K2": 16.2,
+   "light": 0.086
+  },
+  "first half": {
+   "sigma": 11.7,
+   "K2": 10.7,
+   "light": 0.071
+  },
+  "second half": {
+   "sigma": 18.9,
+   "K2": 23.3,
+   "light": 0.085
+  },
+  "847-853 nm only": {
+   "sigma": 10.3,
+   "K2": 15.1,
+   "light": 0.072
+  },
+  "853-858 nm only": {
+   "sigma": 16.8,
+   "K2": 17.3,
+   "light": 0.113
+  },
+  "858-863 nm only": {
+   "sigma": 3.5,
+   "K2": 19.2,
+   "light": 0.056
+  },
+  "863-869 nm only": {
+   "sigma": 14.7,
+   "K2": 16.4,
+   "light": 0.092
+  }
+ },
+ "second_star_resampled": {
+  "K2_mean": 18.4,
+  "K2_sd": 4.1,
+  "K2_95pc": [
+   10.5,
+   25.8
+  ],
+  "weakest_sigma": 20.8
+ },
+ "third_star_standing_still": {
+  "columns": "sigma at 0 km/s, sigma at best speed, formal loss in chi2",
+  "all_visits": [
+   23.6,
+   24.5,
+   45.5
+  ],
+  "giant_moving_fast_only": [
+   19.7,
+   19.9,
+   9.2
+  ],
+  "share_of_resamplings_below_5_km_s": 0.0
+ },
+ "real_star_match": {
+  "4524": {
+   "gaia_dr4": "1783437478347254272",
+   "sigma": 24.81,
+   "light": 0.095,
+   "extra_blur_km_s": 45,
+   "K2": 15
+  },
+  "4549": {
+   "gaia_dr4": "6259839624749536000",
+   "sigma": 24.88,
+   "light": 0.098,
+   "extra_blur_km_s": 45,
+   "K2": 10
+  },
+  "4642": {
+   "gaia_dr4": "4497029912259185664",
+   "sigma": 24.95,
+   "light": 0.101,
+   "extra_blur_km_s": 45,
+   "K2": 15
+  },
+  "4959": {
+   "gaia_dr4": "4867605119390144640",
+   "sigma": 24.99,
+   "light": 0.109,
+   "extra_blur_km_s": 45,
+   "K2": 15
+  },
+  "5133": {
+   "gaia_dr4": "483366069151842176",
+   "sigma": 24.98,
+   "light": 0.115,
+   "extra_blur_km_s": 45,
+   "K2": 15
+  },
+  "5218": {
+   "gaia_dr4": "381669249398576896",
+   "sigma": 24.97,
+   "light": 0.118,
+   "extra_blur_km_s": 45,
+   "K2": 15
+  },
+  "5559": {
+   "gaia_dr4": "3779486081343943296",
+   "sigma": 24.86,
+   "light": 0.118,
+   "extra_blur_km_s": 30,
+   "K2": 15
+  },
+  "5561": {
+   "gaia_dr4": "1307714501073677696",
+   "sigma": 24.78,
+   "light": 0.11,
+   "extra_blur_km_s": 30,
+   "K2": 15
+  },
+  "5869": {
+   "gaia_dr4": "1236539883590875392",
+   "sigma": 24.73,
+   "light": 0.123,
+   "extra_blur_km_s": 45,
+   "K2": 15
+  },
+  "6261": {
+   "gaia_dr4": "2620911059745700992",
+   "sigma": 24.66,
+   "light": 0.14,
+   "extra_blur_km_s": 45,
+   "K2": 15
+  },
+  "6631": {
+   "gaia_dr4": "1217195037356631680",
+   "sigma": 24.03,
+   "light": 0.142,
+   "extra_blur_km_s": 45,
+   "K2": 15
+  },
+  "6879": {
+   "gaia_dr4": "5563082778424141184",
+   "sigma": 22.08,
+   "light": 0.246,
+   "extra_blur_km_s": 60,
+   "K2": 10
+  },
+  "7360": {
+   "gaia_dr4": "5657953658189672448",
+   "sigma": 21.84,
+   "light": 0.17,
+   "extra_blur_km_s": 45,
+   "K2": 15
+  }
+ },
+ "blur_test_5559K": {
+  "0": 24.54,
+  "15": 24.71,
+  "30": 24.86,
+  "45": 24.81,
+  "60": 24.6,
+  "80": 23.89,
+  "100": 22.73,
+  "130": 20.63
+ },
+ "fake_data": {
+  "giant alone": {
+   "all visits": {
+    "sigma": 0.2,
+    "K2": 67.9,
+    "light": 0.001
+   },
+   "giant moving fast only": {
+    "sigma": 1.2,
+    "K2": 59.9,
+    "light": 0.005
+   }
+  },
+  "giant alone, lines 10% deeper and shallower around the orbit": {
+   "all visits": {
+    "sigma": 10.3,
+    "K2": 30.4,
+    "light": 0.039
+   },
+   "giant moving fast only": {
+    "sigma": 1.9,
+    "K2": 6.2,
+    "light": 0.01
+   }
+  },
+  "giant + 5559 K star with 5% of the light, 17 km/s": {
+   "all visits": {
+    "sigma": 11.0,
+    "K2": 10.8,
+    "light": 0.045
+   },
+   "giant moving fast only": {
+    "sigma": 8.1,
+    "K2": 10.2,
+    "light": 0.042
+   }
+  },
+  "giant + 5559 K star with 10%, 17 km/s": {
+   "all visits": {
+    "sigma": 22.8,
+    "K2": 18.4,
+    "light": 0.091
+   },
+   "giant moving fast only": {
+    "sigma": 17.2,
+    "K2": 19.1,
+    "light": 0.087
+   }
+  },
+  "giant + 5559 K star with 10%, 8 km/s": {
+   "all visits": {
+    "sigma": 23.0,
+    "K2": 6.8,
+    "light": 0.098
+   },
+   "giant moving fast only": {
+    "sigma": 17.7,
+    "K2": 6.1,
+    "light": 0.094
+   }
+  }
+ },
+ "same_search_real_data_5559K_template": {
+  "all visits": {
+   "sigma": 24.5,
+   "K2": 17.5,
+   "light": 0.108
+  },
+  "giant moving fast only": {
+   "sigma": 19.9,
+   "K2": 12.4,
+   "light": 0.113
+  }
+ },
+ "wobble": {
+  "visits": 152,
+  "measurements": 1329,
+  "gain_in_2lnL": 224.8,
+  "best_period_from_positions_alone": 42.01,
+  "its_gain": 123.6,
+  "next_best": [
+   23.67,
+   80.9
+  ],
+  "parallax_with_orbit": [
+   0.658,
+   0.011
+  ],
+  "size_mas": [
+   0.144,
+   0.158,
+   0.173
+  ],
+  "tilt_deg": [
+   59.2,
+   68.4,
+   76.8
+  ],
+  "giant_orbit_au_times_sin_tilt": 0.2524
+ },
+ "tidal_signal_ppt": {
+  "g": [
+   -62.7,
+   1.1
+  ],
+  "bp": [
+   -67.1,
+   1.2
+  ],
+  "rp": [
+   -57.9,
+   1.0
+  ]
+ },
+ "tidal_blue_over_red": [
+  1.159,
+  0.029
+ ],
+ "tidal_blue_over_red_model_giant_alone": [
+  1.23,
+  1.41
+ ],
+ "second_star_if_5700_K_and_11_percent": {
+  "absolute_G": 2.28,
+  "luminosity": 10.2,
+  "radius": 3.3
+ },
+ "ultraviolet": {
+  "stars_used": 3720,
+  "observed_NUV_minus_G": 7.54,
+  "corrected_for_dust": 7.18,
+  "single_giants": {
+   "4400-4700 K": 8.97,
+   "4700-5000 K": 8.19
+  },
+  "other_stars": [
+   [
+    5100,
+    7.22
+   ],
+   [
+    5300,
+    6.4
+   ],
+   [
+    5500,
+    5.77
+   ],
+   [
+    5700,
+    5.26
+   ],
+   [
+    5900,
+    4.91
+   ],
+   [
+    6100,
+    4.53
+   ],
+   [
+    6300,
+    4.16
+   ],
+   [
+    6500,
+    3.9
+   ],
+   [
+    6700,
+    3.7
+   ]
+  ],
+  "second_star_if_it_supplies_the_excess": {
+   "giant 4400-4700 K, second star 8.0%": {
+    "second_star_NUV_minus_G": 4.65,
+    "temperature": 6038
+   },
+   "giant 4400-4700 K, second star 11.5%": {
+    "second_star_NUV_minus_G": 5.03,
+    "temperature": 5830
+   },
+   "giant 4400-4700 K, second star 15.0%": {
+    "second_star_NUV_minus_G": 5.31,
+    "temperature": 5679
+   },
+   "giant 4700-5000 K, second star 8.0%": {
+    "second_star_NUV_minus_G": 4.92,
+    "temperature": 5892
+   },
+   "giant 4700-5000 K, second star 11.5%": {
+    "second_star_NUV_minus_G": 5.29,
+    "temperature": 5686
+   },
+   "giant 4700-5000 K, second star 15.0%": {
+    "second_star_NUV_minus_G": 5.56,
+    "temperature": 5582
+   }
+  }
+ },
+ "f_M": {
+  "from_spectra": 1.217,
+  "from_gaia_velocities": 1.155
+ },
+ "masses_95pc": {
+  "everything": {
+   "giant": [
+    0.21,
+    0.34,
+    0.51
+   ],
+   "companion": [
+    1.78,
+    2.04,
+    2.36
+   ],
+   "tilt": [
+    61.7,
+    69.5,
+    77.3
+   ],
+   "companion_light": [
+    0.022,
+    0.106,
+    0.203
+   ],
+   "giant_radius": [
+    11.3,
+    12.7,
+    14.1
+   ],
+   "lobe_filling": [
+    0.72,
+    0.78,
+    0.87
+   ],
+   "K2": [
+    7.2,
+    11.1,
+    15.3
+   ],
+   "chance_of_eclipses": 0.05,
+   "best_2lnL": 349.5,
+   "samples": 2569
+  },
+  "everything, second star's light 8-14% as in the spectra": {
+   "giant": [
+    0.23,
+    0.35,
+    0.5
+   ],
+   "companion": [
+    1.78,
+    2.04,
+    2.36
+   ],
+   "tilt": [
+    62.6,
+    69.4,
+    77.1
+   ],
+   "companion_light": [
+    0.06,
+    0.108,
+    0.159
+   ],
+   "giant_radius": [
+    11.4,
+    12.7,
+    14.0
+   ],
+   "lobe_filling": [
+    0.72,
+    0.78,
+    0.86
+   ],
+   "K2": [
+    7.7,
+    11.1,
+    14.8
+   ],
+   "chance_of_eclipses": 0.04,
+   "best_2lnL": 349.1,
+   "samples": 1550
+  },
+  "if the companion were dark": {
+   "giant": [
+    0.3,
+    0.43,
+    0.6
+   ],
+   "companion": [
+    1.82,
+    2.04,
+    2.32
+   ],
+   "tilt": [
+    67.3,
+    73.3,
+    79.6
+   ],
+   "companion_light": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "giant_radius": [
+    12.1,
+    13.3,
+    14.5
+   ],
+   "lobe_filling": [
+    0.7,
+    0.76,
+    0.83
+   ],
+   "K2": [
+    10.3,
+    13.8,
+    17.7
+   ],
+   "chance_of_eclipses": 0.2,
+   "best_2lnL": 346.5,
+   "samples": 2443
+  },
+  "without the second star's speed": {
+   "giant": [
+    0.19,
+    0.32,
+    0.49
+   ],
+   "companion": [
+    1.77,
+    2.03,
+    2.37
+   ],
+   "tilt": [
+    60.6,
+    68.7,
+    76.9
+   ],
+   "companion_light": [
+    0.028,
+    0.117,
+    0.219
+   ],
+   "giant_radius": [
+    11.2,
+    12.6,
+    13.9
+   ],
+   "lobe_filling": [
+    0.72,
+    0.79,
+    0.88
+   ],
+   "K2": [
+    6.4,
+    10.3,
+    14.8
+   ],
+   "chance_of_eclipses": 0.04,
+   "best_2lnL": 349.9,
+   "samples": 3187
+  },
+  "without the wobble": {
+   "giant": [
+    0.18,
+    0.32,
+    0.5
+   ],
+   "companion": [
+    1.57,
+    1.83,
+    2.56
+   ],
+   "tilt": [
+    57.9,
+    78.5,
+    89.5
+   ],
+   "companion_light": [
+    0.007,
+    0.147,
+    0.378
+   ],
+   "giant_radius": [
+    11.0,
+    12.4,
+    13.9
+   ],
+   "lobe_filling": [
+    0.71,
+    0.78,
+    0.88
+   ],
+   "K2": [
+    6.5,
+    11.3,
+    16.3
+   ],
+   "chance_of_eclipses": 0.59,
+   "best_2lnL": -0.1,
+   "samples": 18031
+  },
+  "without the tidal signal": {
+   "giant": [
+    0.17,
+    0.46,
+    1.07
+   ],
+   "companion": [
+    1.71,
+    2.2,
+    2.98
+   ],
+   "tilt": [
+    60.9,
+    69.1,
+    77.0
+   ],
+   "companion_light": [
+    0.025,
+    0.109,
+    0.202
+   ],
+   "giant_radius": [
+    11.3,
+    12.6,
+    14.0
+   ],
+   "lobe_filling": [
+    0.53,
+    0.71,
+    0.97
+   ],
+   "K2": [
+    6.1,
+    13.6,
+    24.4
+   ],
+   "chance_of_eclipses": 0.04,
+   "best_2lnL": 349.9,
+   "samples": 23368
+  },
+  "without the spin": {
+   "giant": [
+    0.19,
+    0.32,
+    0.51
+   ],
+   "companion": [
+    1.77,
+    2.03,
+    2.37
+   ],
+   "tilt": [
+    60.4,
+    68.8,
+    77.0
+   ],
+   "companion_light": [
+    0.026,
+    0.117,
+    0.226
+   ],
+   "giant_radius": [
+    10.9,
+    12.5,
+    14.0
+   ],
+   "lobe_filling": [
+    0.72,
+    0.78,
+    0.87
+   ],
+   "K2": [
+    6.0,
+    10.4,
+    15.2
+   ],
+   "chance_of_eclipses": 0.04,
+   "best_2lnL": 349.6,
+   "samples": 3411
+  },
+  "without the radius": {
+   "giant": [
+    0.21,
+    0.4,
+    0.67
+   ],
+   "companion": [
+    1.78,
+    2.15,
+    2.7
+   ],
+   "tilt": [
+    59.3,
+    68.2,
+    76.7
+   ],
+   "companion_light": [
+    0.029,
+    0.122,
+    0.225
+   ],
+   "giant_radius": [
+    11.1,
+    13.6,
+    16.4
+   ],
+   "lobe_filling": [
+    0.72,
+    0.8,
+    0.89
+   ],
+   "K2": [
+    7.3,
+    12.1,
+    17.8
+   ],
+   "chance_of_eclipses": 0.04,
+   "best_2lnL": 349.7,
+   "samples": 8101
+  },
+  "wobble, spin, tidal signal and radius, dark": {
+   "giant": [
+    0.28,
+    0.42,
+    0.6
+   ],
+   "companion": [
+    1.8,
+    2.03,
+    2.31
+   ],
+   "tilt": [
+    67.1,
+    73.1,
+    79.5
+   ],
+   "companion_light": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "giant_radius": [
+    12.0,
+    13.2,
+    14.4
+   ],
+   "lobe_filling": [
+    0.7,
+    0.76,
+    0.83
+   ],
+   "K2": [
+    9.9,
+    13.4,
+    17.6
+   ],
+   "chance_of_eclipses": 0.19,
+   "best_2lnL": 346.9,
+   "samples": 2553
+  }
+ }
+}
