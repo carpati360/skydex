@@ -1,0 +1,1365 @@
+{
+ "tidal_signals": {
+  "top": {
+   "published_ppt": 552.1,
+   "gaia_ppt": 37.0,
+   "error": 0.8,
+   "ratio": 14.91
+  },
+  "others": 30,
+  "weakest_gaia_detection_sigma": 5.1,
+  "ratio_median": 0.76,
+  "ratio_range": [
+   0.46,
+   1.39
+  ]
+ },
+ "TIC_210071950": {
+  "P": 29.446,
+  "K1_gaia_velocities": 81.4,
+  "visits": 19,
+  "chi2": 15.2,
+  "gaia_tidal_ppt": {
+   "g": [
+    -36.8,
+    0.7
+   ],
+   "bp": [
+    -40.0,
+    2.4
+   ],
+   "rp": [
+    -32.9,
+    1.7
+   ]
+  },
+  "gaia_full_range_mag": 0.125,
+  "tess_sectors": {
+   "11": {
+    "size_relative_to_gaia_shape": 0.8,
+    "correlation_with_gaia_shape": 0.99,
+    "lowest_and_highest_flux": [
+     0.96,
+     1.03
+    ],
+    "share_of_points_below_4_percent": 0.0
+   },
+   "38": {
+    "size_relative_to_gaia_shape": 1.0,
+    "correlation_with_gaia_shape": 0.96,
+    "lowest_and_highest_flux": [
+     0.95,
+     1.04
+    ],
+    "share_of_points_below_4_percent": 0.0
+   },
+   "99": {
+    "size_relative_to_gaia_shape": 21.7,
+    "correlation_with_gaia_shape": 0.93,
+    "lowest_and_highest_flux": [
+     0.12,
+     2.13
+    ],
+    "share_of_points_below_4_percent": 0.0
+   },
+   "100": {
+    "size_relative_to_gaia_shape": 20.3,
+    "correlation_with_gaia_shape": 0.95,
+    "lowest_and_highest_flux": [
+     0.01,
+     1.86
+    ],
+    "share_of_points_below_4_percent": 0.026
+   },
+   "101": {
+    "size_relative_to_gaia_shape": 19.4,
+    "correlation_with_gaia_shape": 0.84,
+    "lowest_and_highest_flux": [
+     0.03,
+     1.64
+    ],
+    "share_of_points_below_4_percent": 0.006
+   },
+   "102": {
+    "size_relative_to_gaia_shape": 28.3,
+    "correlation_with_gaia_shape": 0.98,
+    "lowest_and_highest_flux": [
+     0.02,
+     1.39
+    ],
+    "share_of_points_below_4_percent": 0.015
+   }
+  },
+  "giant_speed": {
+   "all": 71.7,
+   "without calcium lines": 72.3,
+   "even visits": 71.7,
+   "odd visits": 72.4,
+   "without calcium, even": 72.6,
+   "without calcium, odd": 74.2
+  },
+  "giant_speed_fake_data": {
+   "true 72.5": 72.0,
+   "true 80.4": 79.9
+  },
+  "giant_speed_adopted": [
+   72.5,
+   1.2
+  ],
+  "gas_percent_of_starlight": {
+   "850.036": {
+    "left_peak": 13.6,
+    "middle": 14.3,
+    "right_peak": 17.4
+   },
+   "854.444": {
+    "left_peak": 20.9,
+    "middle": 19.4,
+    "right_peak": 21.8
+   },
+   "866.452": {
+    "left_peak": 16.8,
+    "middle": 17.1,
+    "right_peak": 20.7
+   }
+  },
+  "gas_854nm_halves": {
+   "even": {
+    "left_peak": 19.0,
+    "middle": 18.1,
+    "right_peak": 22.5
+   },
+   "odd": {
+    "left_peak": 22.2,
+    "middle": 20.7,
+    "right_peak": 21.1
+   }
+  },
+  "gas_854nm_fake_data": {
+   "no gas": {
+    "left_peak": -2.1,
+    "middle": -1.5,
+    "right_peak": -1.4
+   },
+   "one peak": {
+    "left_peak": 13.4,
+    "middle": 18.7,
+    "right_peak": 13.7
+   },
+   "two peaks": {
+    "left_peak": 19.0,
+    "middle": 12.7,
+    "right_peak": 19.4
+   }
+  },
+  "f_M_from_spectra": 1.16,
+  "f_M_published": 1.587,
+  "gas_speed_tests": {
+   "bell 110, all visits": {
+    "best_speed": 45.0,
+    "sigma": 32.5,
+    "loss_if_still": 8,
+    "loss_if_15": 5
+   },
+   "bell 110, fast visits": {
+    "best_speed": 115.0,
+    "sigma": 30.6,
+    "loss_if_still": 176,
+    "loss_if_15": 150
+   },
+   "flat 140, all visits": {
+    "best_speed": 5.0,
+    "sigma": 36.7,
+    "loss_if_still": 3,
+    "loss_if_15": 4
+   },
+   "flat 140, fast visits": {
+    "best_speed": 120.0,
+    "sigma": 29.5,
+    "loss_if_still": 82,
+    "loss_if_15": 62
+   },
+   "flat 160, all visits": {
+    "best_speed": 5.0,
+    "sigma": 40.2,
+    "loss_if_still": 1,
+    "loss_if_15": 7
+   },
+   "flat 160, fast visits": {
+    "best_speed": 15.0,
+    "sigma": 30.3,
+    "loss_if_still": 6,
+    "loss_if_15": 0
+   }
+  },
+  "gas_854nm_if_gas_moves_at": {
+   "0": {
+    "left_peak": 24.4,
+    "middle": 23.7,
+    "right_peak": 25.3
+   },
+   "15": {
+    "left_peak": 20.9,
+    "middle": 19.4,
+    "right_peak": 21.8
+   },
+   "45": {
+    "left_peak": 15.6,
+    "middle": 14.5,
+    "right_peak": 17.4
+   },
+   "90": {
+    "left_peak": 10.9,
+    "middle": 11.3,
+    "right_peak": 13.1
+   },
+   "120": {
+    "left_peak": 8.9,
+    "middle": 10.2,
+    "right_peak": 10.8
+   }
+  },
+  "calcium_line_centres": {
+   "this star": [
+    0.77,
+    0.75,
+    0.78
+   ],
+   "real star, 6631 K": [
+    0.61,
+    0.44,
+    0.47
+   ],
+   "real star, 6879 K": [
+    0.71,
+    0.55,
+    0.56
+   ],
+   "real star, 7360 K": [
+    0.63,
+    0.48,
+    0.5
+   ]
+  },
+  "visible_star_mismatch_by_temperature": {
+   "4524": 4.74,
+   "4642": 4.61,
+   "4959": 4.4,
+   "5218": 4.17,
+   "5559": 3.66,
+   "5869": 3.03,
+   "6261": 2.21,
+   "6631": 1.0,
+   "6879": 1.44,
+   "7360": 1.34
+  },
+  "wobble": {
+   "visits": 108,
+   "gain_in_2lnL": 101.3,
+   "best_period_from_positions_alone": 29.48,
+   "its_gain": 54.1,
+   "next_best": [
+    445.8,
+    40.5
+   ]
+  },
+  "largest_possible_tidal_signal_ppt": 246,
+  "masses_95pc": {
+   "everything": {
+    "visible_star": [
+     0.41,
+     0.98,
+     2.18
+    ],
+    "companion": [
+     3.92,
+     5.41,
+     7.46
+    ],
+    "tilt": [
+     35.24,
+     42.25,
+     52.88
+    ],
+    "companion_light": [
+     0.06,
+     0.26,
+     0.41
+    ],
+    "radius": [
+     13.16,
+     16.59,
+     20.59
+    ],
+    "lobe_filling": [
+     0.8,
+     0.92,
+     0.99
+    ],
+    "best_2lnL": 81.3,
+    "samples": 3857
+   },
+   "if the companion gave no light": {
+    "visible_star": [
+     1.24,
+     2.02,
+     3.31
+    ],
+    "companion": [
+     3.69,
+     4.73,
+     6.12
+    ],
+    "tilt": [
+     46.52,
+     52.8,
+     60.14
+    ],
+    "companion_light": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "radius": [
+     15.95,
+     18.89,
+     22.55
+    ],
+    "lobe_filling": [
+     0.73,
+     0.81,
+     0.89
+    ],
+    "best_2lnL": 76.9,
+    "samples": 7549
+   },
+   "without the wobble": {
+    "visible_star": [
+     0.21,
+     0.76,
+     2.14
+    ],
+    "companion": [
+     1.64,
+     2.91,
+     8.33
+    ],
+    "tilt": [
+     34.5,
+     61.19,
+     88.36
+    ],
+    "companion_light": [
+     0.03,
+     0.41,
+     0.68
+    ],
+    "radius": [
+     10.18,
+     14.58,
+     20.11
+    ],
+    "lobe_filling": [
+     0.75,
+     0.88,
+     0.99
+    ],
+    "best_2lnL": -0.0,
+    "samples": 44829
+   },
+   "without the tidal signal": {
+    "visible_star": [
+     0.43,
+     1.4,
+     6.31
+    ],
+    "companion": [
+     4.1,
+     8.55,
+     27.88
+    ],
+    "tilt": [
+     21.69,
+     35.34,
+     50.93
+    ],
+    "companion_light": [
+     0.09,
+     0.36,
+     0.62
+    ],
+    "radius": [
+     11.25,
+     15.19,
+     19.73
+    ],
+    "lobe_filling": [
+     0.43,
+     0.76,
+     0.99
+    ],
+    "best_2lnL": 81.8,
+    "samples": 29885
+   },
+   "without the radius": {
+    "visible_star": [
+     0.11,
+     0.57,
+     4.21
+    ],
+    "companion": [
+     2.52,
+     4.75,
+     9.48
+    ],
+    "tilt": [
+     35.62,
+     43.57,
+     55.17
+    ],
+    "companion_light": [
+     0.04,
+     0.23,
+     0.4
+    ],
+    "radius": [
+     6.95,
+     13.51,
+     28.23
+    ],
+    "lobe_filling": [
+     0.73,
+     0.89,
+     0.99
+    ],
+    "best_2lnL": 81.5,
+    "samples": 31618
+   },
+   "with the published speed": {
+    "visible_star": [
+     0.4,
+     1.0,
+     2.35
+    ],
+    "companion": [
+     4.91,
+     6.83,
+     9.71
+    ],
+    "tilt": [
+     35.06,
+     42.64,
+     53.31
+    ],
+    "companion_light": [
+     0.06,
+     0.25,
+     0.42
+    ],
+    "radius": [
+     13.11,
+     16.58,
+     20.65
+    ],
+    "lobe_filling": [
+     0.78,
+     0.91,
+     1.0
+    ],
+    "best_2lnL": 81.2,
+    "samples": 4417
+   }
+  }
+ },
+ "search": {
+  "5867731646316305536": {
+   "kind": "list",
+   "visits": 19,
+   "signal_to_noise": 21.1,
+   "gas": {
+    "sigma": 35.6,
+    "speed": 20.0,
+    "light": 0.191
+   },
+   "second_star": {
+    "sigma": 1.0,
+    "speed": -30.0,
+    "light": 0.011
+   },
+   "second_star_fast_visits": {
+    "sigma": -6.6,
+    "speed": -30.0,
+    "light": -0.095
+   }
+  },
+  "5833927367482437120": {
+   "kind": "list",
+   "visits": 18,
+   "signal_to_noise": 10.2,
+   "gas": {
+    "sigma": -4.8,
+    "speed": 90.0,
+    "light": -0.029
+   },
+   "second_star": {
+    "sigma": 11.8,
+    "speed": 25.0,
+    "light": 0.159
+   },
+   "second_star_fast_visits": {
+    "sigma": 7.7,
+    "speed": 25.0,
+    "light": 0.143
+   }
+  },
+  "505042597305538944": {
+   "kind": "list",
+   "visits": 35,
+   "signal_to_noise": 8.5,
+   "gas": {
+    "sigma": -7.8,
+    "speed": -30.0,
+    "light": -0.126
+   },
+   "second_star": {
+    "sigma": 11.4,
+    "speed": 25.0,
+    "light": 0.118
+   },
+   "second_star_fast_visits": {
+    "sigma": 6.3,
+    "speed": 25.0,
+    "light": 0.077
+   }
+  },
+  "4055067366503517952": {
+   "kind": "list",
+   "visits": 18,
+   "signal_to_noise": 9.6,
+   "gas": {
+    "sigma": -2.2,
+    "speed": 90.0,
+    "light": -0.013
+   },
+   "second_star": {
+    "sigma": 5.7,
+    "speed": 45.0,
+    "light": 0.074
+   },
+   "second_star_fast_visits": {
+    "sigma": 3.8,
+    "speed": 50.0,
+    "light": 0.072
+   }
+  },
+  "5643252161241163392": {
+   "kind": "list",
+   "visits": 51,
+   "signal_to_noise": 3.0,
+   "gas": {
+    "sigma": -0.5,
+    "speed": 90.0,
+    "light": -0.004
+   },
+   "second_star": {
+    "sigma": 0.2,
+    "speed": 0.0,
+    "light": 0.004
+   },
+   "second_star_fast_visits": {
+    "sigma": 2.5,
+    "speed": 0.0,
+    "light": 0.072
+   }
+  },
+  "2009208966914852096": {
+   "kind": "list",
+   "visits": 31,
+   "signal_to_noise": 3.4,
+   "gas": {
+    "sigma": 0.1,
+    "speed": 90.0,
+    "light": 0.001
+   },
+   "second_star": {
+    "sigma": 1.6,
+    "speed": 0.0,
+    "light": 0.041
+   },
+   "second_star_fast_visits": {
+    "sigma": 1.9,
+    "speed": 5.0,
+    "light": 0.059
+   }
+  },
+  "6132401829045472256": {
+   "kind": "list",
+   "visits": 27,
+   "signal_to_noise": 30.7,
+   "gas": {
+    "sigma": -2.5,
+    "speed": -30.0,
+    "light": -0.015
+   },
+   "second_star": {
+    "sigma": 5.2,
+    "speed": 90.0,
+    "light": 0.017
+   },
+   "second_star_fast_visits": {
+    "sigma": 6.2,
+    "speed": 90.0,
+    "light": 0.025
+   }
+  },
+  "3155317755733917952": {
+   "kind": "list",
+   "visits": 40,
+   "signal_to_noise": 8.0,
+   "gas": {
+    "sigma": -4.3,
+    "speed": -30.0,
+    "light": -0.101
+   },
+   "second_star": {
+    "sigma": 2.9,
+    "speed": 90.0,
+    "light": 0.026
+   },
+   "second_star_fast_visits": {
+    "sigma": 4.0,
+    "speed": 90.0,
+    "light": 0.049
+   }
+  },
+  "5909427944741017984": {
+   "kind": "list",
+   "visits": 58,
+   "signal_to_noise": 5.4,
+   "gas": {
+    "sigma": -4.0,
+    "speed": -30.0,
+    "light": -0.063
+   },
+   "second_star": {
+    "sigma": 3.4,
+    "speed": 90.0,
+    "light": 0.035
+   },
+   "second_star_fast_visits": {
+    "sigma": 4.5,
+    "speed": 90.0,
+    "light": 0.057
+   }
+  },
+  "423427738955239936": {
+   "kind": "control",
+   "visits": 47,
+   "signal_to_noise": 33.1,
+   "gas": {
+    "sigma": -0.9,
+    "speed": 90.0,
+    "light": -0.001
+   },
+   "second_star": {
+    "sigma": 0.1,
+    "speed": -30.0,
+    "light": 0.002
+   },
+   "second_star_fast_visits": {
+    "sigma": 2.8,
+    "speed": 90.0,
+    "light": 0.009
+   }
+  },
+  "844176650958726144": {
+   "kind": "control",
+   "visits": 54,
+   "signal_to_noise": 29.6,
+   "gas": {
+    "sigma": -7.4,
+    "speed": -30.0,
+    "light": -0.068
+   },
+   "second_star": {
+    "sigma": 16.5,
+    "speed": 55.0,
+    "light": 0.044
+   },
+   "second_star_fast_visits": {
+    "sigma": 8.7,
+    "speed": 40.0,
+    "light": 0.039
+   }
+  },
+  "486148348965519360": {
+   "kind": "control",
+   "visits": 62,
+   "signal_to_noise": 23.3,
+   "gas": {
+    "sigma": -6.6,
+    "speed": 90.0,
+    "light": -0.012
+   },
+   "second_star": {
+    "sigma": 13.9,
+    "speed": 40.0,
+    "light": 0.05
+   },
+   "second_star_fast_visits": {
+    "sigma": 11.0,
+    "speed": 40.0,
+    "light": 0.049
+   }
+  },
+  "1272856855736663040": {
+   "kind": "control",
+   "visits": 56,
+   "signal_to_noise": 21.3,
+   "gas": {
+    "sigma": -15.2,
+    "speed": 90.0,
+    "light": -0.028
+   },
+   "second_star": {
+    "sigma": 29.4,
+    "speed": 45.0,
+    "light": 0.113
+   },
+   "second_star_fast_visits": {
+    "sigma": 24.3,
+    "speed": 45.0,
+    "light": 0.11
+   }
+  },
+  "450207237998808064": {
+   "kind": "control",
+   "visits": 72,
+   "signal_to_noise": 22.3,
+   "gas": {
+    "sigma": -6.7,
+    "speed": -25.0,
+    "light": -0.114
+   },
+   "second_star": {
+    "sigma": 5.4,
+    "speed": 90.0,
+    "light": 0.017
+   },
+   "second_star_fast_visits": {
+    "sigma": 4.7,
+    "speed": 90.0,
+    "light": 0.02
+   }
+  },
+  "5345306191114022272": {
+   "kind": "control",
+   "visits": 41,
+   "signal_to_noise": 23.3,
+   "gas": {
+    "sigma": -3.1,
+    "speed": 50.0,
+    "light": -0.007
+   },
+   "second_star": {
+    "sigma": 0.0,
+    "speed": 90.0,
+    "light": 0.0
+   },
+   "second_star_fast_visits": {
+    "sigma": 3.6,
+    "speed": 90.0,
+    "light": 0.015
+   }
+  },
+  "6790555608096181120": {
+   "kind": "control",
+   "visits": 34,
+   "signal_to_noise": 19.5,
+   "gas": {
+    "sigma": 0.3,
+    "speed": -30.0,
+    "light": 0.002
+   },
+   "second_star": {
+    "sigma": -0.3,
+    "speed": -30.0,
+    "light": -0.002
+   },
+   "second_star_fast_visits": {
+    "sigma": -0.3,
+    "speed": 75.0,
+    "light": -0.002
+   }
+  }
+ },
+ "second_star_tests": {
+  "5833927367482437120": {
+   "giant_speed": 54.0,
+   "subsets": {
+    "all": {
+     "sigma": 11.6,
+     "speed": 25.0,
+     "light": 0.157
+    },
+    "giant moving fast only": {
+     "sigma": 7.5,
+     "speed": 25.0,
+     "light": 0.139
+    },
+    "without calcium lines": {
+     "sigma": 8.3,
+     "speed": 15.0,
+     "light": 0.537
+    },
+    "even visits": {
+     "sigma": 8.4,
+     "speed": 20.0,
+     "light": 0.188
+    },
+    "odd visits": {
+     "sigma": 7.9,
+     "speed": 25.0,
+     "light": 0.127
+    },
+    "first half": {
+     "sigma": 9.0,
+     "speed": 20.0,
+     "light": 0.179
+    },
+    "second half": {
+     "sigma": 7.4,
+     "speed": 25.0,
+     "light": 0.123
+    },
+    "847-855.6 nm only": {
+     "sigma": 7.8,
+     "speed": 25.0,
+     "light": 0.14
+    },
+    "855.6-869 nm only": {
+     "sigma": 8.8,
+     "speed": 25.0,
+     "light": 0.187
+    }
+   },
+   "real_star_match": {
+    "4524": {
+     "sigma": 13.1,
+     "light": 0.131
+    },
+    "4642": {
+     "sigma": 12.8,
+     "light": 0.138
+    },
+    "4959": {
+     "sigma": 12.4,
+     "light": 0.14
+    },
+    "5218": {
+     "sigma": 12.1,
+     "light": 0.15
+    },
+    "5559": {
+     "sigma": 11.6,
+     "light": 0.157
+    },
+    "5869": {
+     "sigma": 11.1,
+     "light": 0.147
+    },
+    "6261": {
+     "sigma": 10.8,
+     "light": 0.162
+    },
+    "6631": {
+     "sigma": 10.2,
+     "light": 0.155
+    },
+    "6879": {
+     "sigma": 9.9,
+     "light": 0.221
+    },
+    "7360": {
+     "sigma": 9.6,
+     "light": 0.176
+    }
+   },
+   "resampled": {
+    "speed": [
+     23.2,
+     5.1
+    ],
+    "light": [
+     0.144,
+     0.018
+    ],
+    "weakest_sigma": 7.7
+   },
+   "fake_data": {
+    "giant alone": {
+     "all": {
+      "sigma": 1.2,
+      "speed": -10.0,
+      "light": 0.02
+     },
+     "fast": {
+      "sigma": 0.7,
+      "speed": -10.0,
+      "light": 0.016
+     }
+    },
+    "giant alone, lines 10% deeper and shallower around the orbit": {
+     "all": {
+      "sigma": 5.0,
+      "speed": 90.0,
+      "light": 0.051
+     },
+     "fast": {
+      "sigma": -0.6,
+      "speed": 90.0,
+      "light": -0.008
+     }
+    },
+    "second star with 10%": {
+     "all": {
+      "sigma": 7.2,
+      "speed": 15.0,
+      "light": 0.093
+     },
+     "fast": {
+      "sigma": 5.1,
+      "speed": 10.0,
+      "light": 0.093
+     }
+    }
+   },
+   "least_companion_mass": [
+    1.25,
+    1.64,
+    2.1
+   ],
+   "loss_if_second_light_stood_still": 57.0,
+   "approaching_visits": 3,
+   "without_each_approaching_visit": [
+    {
+     "sigma": 12.9,
+     "speed": 20.0,
+     "light": 0.13
+    },
+    {
+     "sigma": 12.1,
+     "speed": 20.0,
+     "light": 0.129
+    },
+    {
+     "sigma": 12.7,
+     "speed": 20.0,
+     "light": 0.14
+    }
+   ],
+   "without_all_approaching_visits": {
+    "sigma": 11.4,
+    "speed": 20.0,
+    "light": 0.139
+   },
+   "leave_one_out": {
+    "weakest_sigma": 11.7,
+    "speeds": [
+     20.0,
+     20.0
+    ]
+   }
+  },
+  "505042597305538944": {
+   "giant_speed": 64.4,
+   "subsets": {
+    "all": {
+     "sigma": 9.1,
+     "speed": 30.0,
+     "light": 0.095
+    },
+    "giant moving fast only": {
+     "sigma": 4.1,
+     "speed": 30.0,
+     "light": 0.05
+    },
+    "without calcium lines": {
+     "sigma": 6.8,
+     "speed": 25.0,
+     "light": 0.333
+    },
+    "even visits": {
+     "sigma": 5.5,
+     "speed": 90.0,
+     "light": 0.065
+    },
+    "odd visits": {
+     "sigma": 8.2,
+     "speed": 25.0,
+     "light": 0.11
+    },
+    "first half": {
+     "sigma": 6.7,
+     "speed": 25.0,
+     "light": 0.091
+    },
+    "second half": {
+     "sigma": 5.9,
+     "speed": 35.0,
+     "light": 0.084
+    },
+    "847-855.6 nm only": {
+     "sigma": 5.1,
+     "speed": 90.0,
+     "light": 0.062
+    },
+    "855.6-869 nm only": {
+     "sigma": 7.7,
+     "speed": 25.0,
+     "light": 0.128
+    }
+   },
+   "real_star_match": {
+    "4524": {
+     "sigma": 9.8,
+     "light": 0.075
+    },
+    "4642": {
+     "sigma": 9.6,
+     "light": 0.078
+    },
+    "4959": {
+     "sigma": 9.4,
+     "light": 0.083
+    },
+    "5218": {
+     "sigma": 9.2,
+     "light": 0.089
+    },
+    "5559": {
+     "sigma": 9.1,
+     "light": 0.095
+    },
+    "5869": {
+     "sigma": 8.7,
+     "light": 0.089
+    },
+    "6261": {
+     "sigma": 8.6,
+     "light": 0.101
+    },
+    "6631": {
+     "sigma": 8.0,
+     "light": 0.095
+    },
+    "6879": {
+     "sigma": 7.5,
+     "light": 0.138
+    },
+    "7360": {
+     "sigma": 7.3,
+     "light": 0.11
+    }
+   },
+   "resampled": {
+    "speed": [
+     36.3,
+     19.9
+    ],
+    "light": [
+     0.085,
+     0.012
+    ],
+    "weakest_sigma": 5.8
+   },
+   "fake_data": {
+    "giant alone": {
+     "all": {
+      "sigma": 1.9,
+      "speed": 45.0,
+      "light": 0.016
+     },
+     "fast": {
+      "sigma": 1.3,
+      "speed": 85.0,
+      "light": 0.012
+     }
+    },
+    "giant alone, lines 10% deeper and shallower around the orbit": {
+     "all": {
+      "sigma": 3.7,
+      "speed": 90.0,
+      "light": 0.028
+     },
+     "fast": {
+      "sigma": 0.5,
+      "speed": -30.0,
+      "light": 0.008
+     }
+    },
+    "second star with 10%": {
+     "all": {
+      "sigma": 8.7,
+      "speed": 15.0,
+      "light": 0.085
+     },
+     "fast": {
+      "sigma": 7.0,
+      "speed": 10.0,
+      "light": 0.08
+     }
+    }
+   },
+   "least_companion_mass": [
+    0.65,
+    1.52,
+    2.92
+   ]
+  },
+  "4055067366503517952": {
+   "giant_speed": 59.8,
+   "subsets": {
+    "all": {
+     "sigma": 12.8,
+     "speed": 0.0,
+     "light": 0.199
+    },
+    "giant moving fast only": {
+     "sigma": 8.8,
+     "speed": -5.0,
+     "light": 0.203
+    },
+    "without calcium lines": {
+     "sigma": 5.9,
+     "speed": 15.0,
+     "light": 0.393
+    },
+    "even visits": {
+     "sigma": 11.6,
+     "speed": 10.0,
+     "light": 0.213
+    },
+    "odd visits": {
+     "sigma": 5.7,
+     "speed": -20.0,
+     "light": 0.167
+    },
+    "first half": {
+     "sigma": 8.6,
+     "speed": 10.0,
+     "light": 0.159
+    },
+    "second half": {
+     "sigma": 8.1,
+     "speed": -10.0,
+     "light": 0.219
+    },
+    "847-855.6 nm only": {
+     "sigma": 8.0,
+     "speed": -10.0,
+     "light": 0.175
+    },
+    "855.6-869 nm only": {
+     "sigma": 10.2,
+     "speed": 5.0,
+     "light": 0.245
+    }
+   },
+   "real_star_match": {
+    "4524": {
+     "sigma": 14.2,
+     "light": 0.153
+    },
+    "4642": {
+     "sigma": 14.1,
+     "light": 0.163
+    },
+    "4959": {
+     "sigma": 13.5,
+     "light": 0.168
+    },
+    "5218": {
+     "sigma": 13.3,
+     "light": 0.188
+    },
+    "5559": {
+     "sigma": 12.8,
+     "light": 0.199
+    },
+    "5869": {
+     "sigma": 12.4,
+     "light": 0.188
+    },
+    "6261": {
+     "sigma": 12.1,
+     "light": 0.208
+    },
+    "6631": {
+     "sigma": 11.1,
+     "light": 0.189
+    },
+    "6879": {
+     "sigma": 9.5,
+     "light": 0.237
+    },
+    "7360": {
+     "sigma": 9.4,
+     "light": 0.197
+    }
+   },
+   "resampled": {
+    "speed": [
+     1.6,
+     14.2
+    ],
+    "light": [
+     0.184,
+     0.033
+    ],
+    "weakest_sigma": 5.5
+   },
+   "fake_data": {
+    "giant alone": {
+     "all": {
+      "sigma": 0.6,
+      "speed": 40.0,
+      "light": 0.007
+     },
+     "fast": {
+      "sigma": 0.3,
+      "speed": 40.0,
+      "light": 0.004
+     }
+    },
+    "giant alone, lines 10% deeper and shallower around the orbit": {
+     "all": {
+      "sigma": 3.9,
+      "speed": 90.0,
+      "light": 0.04
+     },
+     "fast": {
+      "sigma": -0.8,
+      "speed": 90.0,
+      "light": -0.013
+     }
+    },
+    "second star with 10%": {
+     "all": {
+      "sigma": 6.9,
+      "speed": 20.0,
+      "light": 0.084
+     },
+     "fast": {
+      "sigma": 4.2,
+      "speed": 15.0,
+      "light": 0.078
+     }
+    }
+   },
+   "least_companion_mass": [
+    0.68,
+    0.69,
+    1.46
+   ]
+  }
+ },
+ "offset_test": {
+  "5867731646316305536": {
+   "sigma_at_right_centre": 2.6,
+   "best_sigma_anywhere": 2.8,
+   "at_offset": -10,
+   "at_speed": -30.0
+  },
+  "5833927367482437120": {
+   "sigma_at_right_centre": 13.1,
+   "best_sigma_anywhere": 13.1,
+   "at_offset": 0,
+   "at_speed": 20.0
+  },
+  "505042597305538944": {
+   "sigma_at_right_centre": 9.8,
+   "best_sigma_anywhere": 10.1,
+   "at_offset": -10,
+   "at_speed": 25.0
+  },
+  "4055067366503517952": {
+   "sigma_at_right_centre": 14.2,
+   "best_sigma_anywhere": 14.2,
+   "at_offset": 0,
+   "at_speed": 5.0
+  },
+  "5643252161241163392": {
+   "sigma_at_right_centre": 0.8,
+   "best_sigma_anywhere": 1.9,
+   "at_offset": -40,
+   "at_speed": -30.0
+  },
+  "2009208966914852096": {
+   "sigma_at_right_centre": 2.2,
+   "best_sigma_anywhere": 2.2,
+   "at_offset": 0,
+   "at_speed": 0.0
+  },
+  "6132401829045472256": {
+   "sigma_at_right_centre": 5.4,
+   "best_sigma_anywhere": 8.3,
+   "at_offset": 50,
+   "at_speed": 90.0
+  },
+  "3155317755733917952": {
+   "sigma_at_right_centre": 2.7,
+   "best_sigma_anywhere": 5.2,
+   "at_offset": -50,
+   "at_speed": 80.0
+  },
+  "5909427944741017984": {
+   "sigma_at_right_centre": 3.5,
+   "best_sigma_anywhere": 4.4,
+   "at_offset": 40,
+   "at_speed": 90.0
+  },
+  "423427738955239936": {
+   "sigma_at_right_centre": -0.2,
+   "best_sigma_anywhere": 8.8,
+   "at_offset": -60,
+   "at_speed": 25.0
+  },
+  "844176650958726144": {
+   "sigma_at_right_centre": 16.1,
+   "best_sigma_anywhere": 16.7,
+   "at_offset": -20,
+   "at_speed": 75.0
+  },
+  "486148348965519360": {
+   "sigma_at_right_centre": 13.3,
+   "best_sigma_anywhere": 13.3,
+   "at_offset": 0,
+   "at_speed": 40.0
+  },
+  "1272856855736663040": {
+   "sigma_at_right_centre": 28.7,
+   "best_sigma_anywhere": 28.7,
+   "at_offset": 0,
+   "at_speed": 45.0
+  },
+  "450207237998808064": {
+   "sigma_at_right_centre": 4.8,
+   "best_sigma_anywhere": 5.2,
+   "at_offset": -50,
+   "at_speed": 90.0
+  },
+  "5345306191114022272": {
+   "sigma_at_right_centre": 0.6,
+   "best_sigma_anywhere": 11.5,
+   "at_offset": -60,
+   "at_speed": 25.0
+  },
+  "6790555608096181120": {
+   "sigma_at_right_centre": -0.3,
+   "best_sigma_anywhere": 0.9,
+   "at_offset": -60,
+   "at_speed": -30.0
+  }
+ }
+}
