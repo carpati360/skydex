@@ -1,0 +1,921 @@
+{
+ "orbits": {
+  "4302505002297183872": {
+   "visits": 20,
+   "P": 15.3307,
+   "P_err": 0.0021,
+   "K1": 92.79,
+   "K1_err": 2.94,
+   "gamma": 5.27,
+   "gamma_err": 2.12,
+   "extra_scatter": 7.3,
+   "f_M": 1.269,
+   "gaia_catalogue": {
+    "period": 15.3281,
+    "semi_amplitude_primary": 94.0658,
+    "semi_amplitude_primary_error": 3.8429,
+    "flags": 268435456
+   }
+  },
+  "579721530130028032": {
+   "visits": 23,
+   "P": 12.2486,
+   "P_err": 0.0006,
+   "K1": 78.85,
+   "K1_err": 0.96,
+   "gamma": -12.47,
+   "gamma_err": 0.77,
+   "extra_scatter": 2.65,
+   "f_M": 0.622,
+   "gaia_catalogue": {
+    "period": 12.2489,
+    "semi_amplitude_primary": 77.8953,
+    "semi_amplitude_primary_error": 1.1518,
+    "flags": 0
+   }
+  },
+  "5614271783517764480": {
+   "visits": 77,
+   "P": 20.8711,
+   "P_err": 0.0018,
+   "K1": 69.0,
+   "K1_err": 1.01,
+   "gamma": 62.72,
+   "gamma_err": 0.74,
+   "extra_scatter": 4.98,
+   "f_M": 0.711,
+   "gaia_catalogue": {
+    "period": 20.8707,
+    "semi_amplitude_primary": 68.9532,
+    "semi_amplitude_primary_error": 1.0608,
+    "flags": 0
+   }
+  }
+ },
+ "outer_body_5614271783517764480_gaia": {
+  "solution": "OrbitalPoorlyConstrained",
+  "P_d": 2243.0,
+  "P_err": 546.8,
+  "e": 0.73,
+  "inclination": 42.2,
+  "a0_mas": 0.301,
+  "a0_err": 0.167,
+  "parallax": 0.3954,
+  "parallax_err": 0.0085,
+  "significance": 1.8
+ },
+ "outer_body_5614271783517764480_velocities": {
+  "predicted_K_from_sky_motion": 3.62,
+  "fits": {
+   "no drift": {
+    "chi2": 72.9,
+    "extra": [],
+    "extra_err": []
+   },
+   "straight-line drift": {
+    "chi2": 64.0,
+    "extra": [
+     4.04
+    ],
+    "extra_err": [
+     1.35
+    ]
+   },
+   "Gaia outer orbit, size fitted": {
+    "chi2": 60.9,
+    "extra": [
+     5.19
+    ],
+    "extra_err": [
+     1.49
+    ],
+    "leave_one_day_out_error": 2.28
+   },
+   "Gaia outer orbit, size from sky motion": {
+    "chi2": 62.0,
+    "extra": [],
+    "extra_err": []
+   }
+  },
+  "third_body_mass_if_faint_for_inner_pair_3_3_Msun": 0.56
+ },
+ "outer_body_4302505002297183872_gaia": {
+  "solution": "JerkColour",
+  "significance": 5.11,
+  "parallax": 0.5814,
+  "acceleration_mas_yr2": [
+   -0.054,
+   0.0117,
+   0.0128,
+   0.0062
+  ],
+  "jerk_mas_yr3": [
+   -0.098,
+   0.0198,
+   0.0102,
+   0.0125
+  ]
+ },
+ "astrometry_origin_in_gaia_source": {
+  "579721530130028032": "all_source_astrometry",
+  "5614271783517764480": "nss_two_body_orbit",
+  "4302505002297183872": "nss_acceleration_astro"
+ },
+ "dust": {
+  "4302505002297183872": {
+   "EBV_SandF": 0.5926,
+   "EBV_SFD": 0.6891,
+   "A_V_whole_column": [
+    1.84,
+    2.14
+   ],
+   "A_V_parent_SED_single_and_binary": [
+    3.1,
+    3.6
+   ],
+   "A_G_gaia_gspphot": 1.58,
+   "galactic_latitude": -5.0
+  },
+  "579721530130028032": {
+   "EBV_SandF": 0.0459,
+   "EBV_SFD": 0.0533,
+   "A_V_whole_column": [
+    0.14,
+    0.17
+   ],
+   "A_V_parent_SED_single_and_binary": [
+    1.9,
+    1.6
+   ],
+   "A_G_gaia_gspphot": 0.36,
+   "galactic_latitude": 34.3
+  },
+  "5614271783517764480": {
+   "EBV_SandF": 0.571,
+   "EBV_SFD": 0.664,
+   "A_V_whole_column": [
+    1.77,
+    2.06
+   ],
+   "A_V_parent_SED_single_and_binary": [
+    2.7,
+    2.5
+   ],
+   "A_G_gaia_gspphot": 0.93,
+   "galactic_latitude": -1.1
+  }
+ },
+ "radius": {
+  "4302505002297183872": {
+   "teff": 4884,
+   "parallaxes_DR4_DR3": [
+    0.5813593544585821,
+    0.5888
+   ],
+   "A_G_used": [
+    1.58,
+    1.47
+   ],
+   "R_range": [
+    9.6,
+    11.9
+   ]
+  },
+  "579721530130028032": {
+   "teff": 4624,
+   "parallaxes_DR4_DR3": [
+    1.04950270816153,
+    1.0127
+   ],
+   "A_G_used": [
+    0.36,
+    0.11
+   ],
+   "R_range": [
+    7.1,
+    9.8
+   ]
+  },
+  "5614271783517764480": {
+   "teff": 4670,
+   "parallaxes_DR4_DR3": [
+    0.3954279672806233,
+    0.492
+   ],
+   "A_G_used": [
+    0.93,
+    1.42
+   ],
+   "R_range": [
+    11.2,
+    20.9
+   ],
+   "R_DR4_parallax": [
+    15.2,
+    19.0
+   ]
+  }
+ },
+ "light_curves_ppt": {
+  "4302505002297183872": {
+   "g": {
+    "n": 81,
+    "one_per_orbit_cos": 3.7,
+    "sin": 1.1,
+    "err": 3.2,
+    "tidal_2f": 59.8,
+    "tidal_err": 3.5
+   },
+   "bp": {
+    "n": 76,
+    "one_per_orbit_cos": 3.6,
+    "sin": -2.1,
+    "err": 4.5,
+    "tidal_2f": 67.7,
+    "tidal_err": 5.2
+   },
+   "rp": {
+    "n": 75,
+    "one_per_orbit_cos": 1.9,
+    "sin": -1.5,
+    "err": 2.9,
+    "tidal_2f": 57.9,
+    "tidal_err": 3.4
+   },
+   "tidal_blue_over_red": 1.169
+  },
+  "579721530130028032": {
+   "g": {
+    "n": 54,
+    "one_per_orbit_cos": 6.8,
+    "sin": -6.9,
+    "err": 6.6,
+    "tidal_2f": 50.7,
+    "tidal_err": 5.6
+   },
+   "bp": {
+    "n": 33,
+    "one_per_orbit_cos": 16.5,
+    "sin": 8.3,
+    "err": 11.1,
+    "tidal_2f": 58.7,
+    "tidal_err": 11.1
+   },
+   "rp": {
+    "n": 33,
+    "one_per_orbit_cos": 9.7,
+    "sin": 10.3,
+    "err": 7.5,
+    "tidal_2f": 50.9,
+    "tidal_err": 8.0
+   },
+   "tidal_blue_over_red": 1.153
+  },
+  "5614271783517764480": {
+   "g": {
+    "n": 167,
+    "one_per_orbit_cos": 26.0,
+    "sin": -16.6,
+    "err": 4.4,
+    "tidal_2f": 61.2,
+    "tidal_err": 3.9
+   },
+   "bp": {
+    "n": 160,
+    "one_per_orbit_cos": 28.0,
+    "sin": -21.8,
+    "err": 5.4,
+    "tidal_2f": 66.2,
+    "tidal_err": 4.8
+   },
+   "rp": {
+    "n": 159,
+    "one_per_orbit_cos": 21.8,
+    "sin": -16.3,
+    "err": 4.0,
+    "tidal_2f": 57.8,
+    "tidal_err": 3.5
+   },
+   "tidal_blue_over_red": 1.145
+  }
+ },
+ "one_per_orbit_from_tidal_shape_ppt": {
+  "q 0.7 fill 0.83 i 74": 5.5,
+  "q 0.7 fill 0.92 i 80": 13.9,
+  "q 0.7 fill 1.0 i 90": 34.9
+ },
+ "masses_95pc_dark_companion": {
+  "4302505002297183872": {
+   "all": {
+    "giant": [
+     0.81,
+     1.25,
+     1.88
+    ],
+    "companion": [
+     2.53,
+     3.43,
+     4.53
+    ],
+    "tilt": [
+     51.0,
+     63.0,
+     88.0
+    ],
+    "lobe_filling": [
+     0.72,
+     0.82,
+     0.92
+    ]
+   },
+   "without tidal signal": {
+    "giant": [
+     0.63,
+     1.29,
+     3.19
+    ],
+    "companion": [
+     2.27,
+     3.51,
+     4.77
+    ],
+    "tilt": [
+     51.0,
+     65.0,
+     88.0
+    ],
+    "lobe_filling": [
+     0.57,
+     0.81,
+     0.99
+    ]
+   },
+   "without line width": {
+    "giant": [
+     0.89,
+     1.43,
+     2.18
+    ],
+    "companion": [
+     2.53,
+     3.25,
+     4.37
+    ],
+    "tilt": [
+     53.0,
+     72.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.71,
+     0.8,
+     0.9
+    ]
+   }
+  },
+  "579721530130028032": {
+   "all": {
+    "giant": [
+     0.68,
+     1.07,
+     1.66
+    ],
+    "companion": [
+     1.45,
+     1.84,
+     2.26
+    ],
+    "tilt": [
+     58.0,
+     74.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.67,
+     0.76,
+     0.87
+    ]
+   },
+   "without tidal signal": {
+    "giant": [
+     0.45,
+     0.96,
+     2.19
+    ],
+    "companion": [
+     1.23,
+     1.79,
+     2.41
+    ],
+    "tilt": [
+     58.0,
+     76.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.57,
+     0.8,
+     0.99
+    ]
+   },
+   "without line width": {
+    "giant": [
+     0.6,
+     1.1,
+     1.85
+    ],
+    "companion": [
+     1.45,
+     1.87,
+     2.29
+    ],
+    "tilt": [
+     56.0,
+     75.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.67,
+     0.76,
+     0.87
+    ]
+   }
+  },
+  "5614271783517764480 (DR4 distance)": {
+   "all": {
+    "giant": [
+     1.04,
+     1.67,
+     2.48
+    ],
+    "companion": [
+     1.9,
+     2.41,
+     2.79
+    ],
+    "tilt": [
+     60.0,
+     74.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.74,
+     0.83,
+     0.92
+    ]
+   },
+   "without tidal signal": {
+    "giant": [
+     0.82,
+     1.45,
+     2.56
+    ],
+    "companion": [
+     1.7,
+     2.32,
+     2.81
+    ],
+    "tilt": [
+     59.0,
+     73.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.68,
+     0.88,
+     0.99
+    ]
+   },
+   "without line width": {
+    "giant": [
+     1.26,
+     2.12,
+     2.79
+    ],
+    "companion": [
+     2.07,
+     2.56,
+     2.92
+    ],
+    "tilt": [
+     64.0,
+     81.0,
+     90.0
+    ],
+    "lobe_filling": [
+     0.75,
+     0.84,
+     0.91
+    ]
+   }
+  },
+  "5614271783517764480 (DR3 distance)": {
+   "all": {
+    "giant": [
+     0.8,
+     1.33,
+     2.07
+    ],
+    "companion": [
+     1.7,
+     2.19,
+     2.65
+    ],
+    "tilt": [
+     58.0,
+     74.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.73,
+     0.81,
+     0.91
+    ]
+   },
+   "without tidal signal": {
+    "giant": [
+     0.62,
+     1.25,
+     2.54
+    ],
+    "companion": [
+     1.51,
+     2.16,
+     2.78
+    ],
+    "tilt": [
+     58.0,
+     76.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.61,
+     0.83,
+     0.99
+    ]
+   },
+   "without line width": {
+    "giant": [
+     0.77,
+     1.44,
+     2.35
+    ],
+    "companion": [
+     1.72,
+     2.24,
+     2.71
+    ],
+    "tilt": [
+     58.0,
+     76.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.73,
+     0.81,
+     0.91
+    ]
+   }
+  }
+ },
+ "hydrogen_line": {
+  "single_giants": 70,
+  "scatter_single_giants": 0.033,
+  "control_binaries": 39,
+  "control_median": -0.047,
+  "control_robust_sd": 0.066,
+  "control_residuals": [
+   -0.259,
+   0.244,
+   -0.142,
+   -0.073,
+   -0.071,
+   -0.122,
+   -0.047,
+   -0.066,
+   0.069,
+   -0.076,
+   0.006,
+   -0.035,
+   -0.085,
+   -0.029,
+   0.058,
+   -0.008,
+   -0.133,
+   -0.011,
+   0.079,
+   -0.151,
+   -0.074,
+   -0.363,
+   -0.063,
+   -0.135,
+   -0.057,
+   -0.044,
+   -0.044,
+   -0.005,
+   -0.003,
+   -0.129,
+   -0.02,
+   -0.503,
+   -0.136,
+   -0.038,
+   -0.069,
+   0.025,
+   0.049,
+   0.027,
+   0.143
+  ],
+  "targets": {
+   "4302505002297183872": {
+    "residual": -0.0,
+    "noise_from_visits": 0.126,
+    "normal_star_companion": {
+     "2.5": {
+      "light_share_860nm": [
+       0.287,
+       0.249
+      ],
+      "expected_rise": [
+       0.496,
+       0.432
+      ],
+      "sigma_against": [
+       3.1,
+       2.7
+      ]
+     },
+     "3.0": {
+      "light_share_860nm": [
+       0.399,
+       0.354
+      ],
+      "expected_rise": [
+       0.739,
+       0.656
+      ],
+      "sigma_against": [
+       4.8,
+       4.3
+      ]
+     },
+     "3.3": {
+      "light_share_860nm": [
+       0.442,
+       0.396
+      ],
+      "expected_rise": [
+       0.535,
+       0.479
+      ],
+      "sigma_against": [
+       3.4,
+       3.0
+      ]
+     },
+     "4.0": {
+      "light_share_860nm": [
+       0.553,
+       0.505
+      ],
+      "expected_rise": [
+       0.89,
+       0.814
+      ],
+      "sigma_against": [
+       5.9,
+       5.4
+      ]
+     },
+     "4.3": {
+      "light_share_860nm": [
+       0.583,
+       0.536
+      ],
+      "expected_rise": [
+       0.585,
+       0.538
+      ],
+      "sigma_against": [
+       3.8,
+       3.4
+      ]
+     }
+    }
+   },
+   "579721530130028032": {
+    "residual": -0.071,
+    "noise_from_visits": 0.034,
+    "normal_star_companion": {
+     "1.5": {
+      "light_share_860nm": [
+       0.137,
+       0.106
+      ],
+      "expected_rise": [
+       0.138,
+       0.107
+      ],
+      "sigma_against": [
+       2.2,
+       1.8
+      ]
+     },
+     "1.7": {
+      "light_share_860nm": [
+       0.189,
+       0.149
+      ],
+      "expected_rise": [
+       0.193,
+       0.152
+      ],
+      "sigma_against": [
+       2.9,
+       2.4
+      ]
+     },
+     "1.9": {
+      "light_share_860nm": [
+       0.248,
+       0.198
+      ],
+      "expected_rise": [
+       0.392,
+       0.313
+      ],
+      "sigma_against": [
+       5.6,
+       4.5
+      ]
+     },
+     "2.0": {
+      "light_share_860nm": [
+       0.29,
+       0.234
+      ],
+      "expected_rise": [
+       0.42,
+       0.339
+      ],
+      "sigma_against": [
+       6.0,
+       4.9
+      ]
+     }
+    }
+   },
+   "5614271783517764480": {
+    "residual": -0.084,
+    "noise_from_visits": 0.074,
+    "normal_star_companion": {
+     "1.7": {
+      "light_share_860nm": [
+       0.082,
+       0.034
+      ],
+      "expected_rise": [
+       0.084,
+       0.035
+      ],
+      "sigma_against": [
+       1.2,
+       0.7
+      ]
+     },
+     "1.9": {
+      "light_share_860nm": [
+       0.113,
+       0.048
+      ],
+      "expected_rise": [
+       0.177,
+       0.075
+      ],
+      "sigma_against": [
+       2.2,
+       1.1
+      ]
+     },
+     "2.0": {
+      "light_share_860nm": [
+       0.136,
+       0.058
+      ],
+      "expected_rise": [
+       0.197,
+       0.085
+      ],
+      "sigma_against": [
+       2.3,
+       1.2
+      ]
+     }
+    }
+   }
+  },
+  "narrow_index_comparison": {
+   "noise_4302_from_visits": 0.077,
+   "control_robust_sd": 0.07,
+   "cases": {
+    "2.5 Msun beside 4302505002297183872": {
+     "wide_rise": 0.476,
+     "wide_signal_to_noise": 3.3,
+     "narrow_rise": 0.123,
+     "narrow_signal_to_noise": 1.2
+    },
+    "4.0 Msun beside 4302505002297183872": {
+     "wide_rise": 0.854,
+     "wide_signal_to_noise": 6.0,
+     "narrow_rise": 0.219,
+     "narrow_signal_to_noise": 2.1
+    }
+   }
+  }
+ },
+ "calcium_strength_ratio": {
+  "single_giant_scatter": 0.028,
+  "control_binaries": [
+   0.836,
+   0.046,
+   39
+  ],
+  "targets": {
+   "4302505002297183872": 0.711,
+   "579721530130028032": 0.827,
+   "5614271783517764480": 0.773
+  },
+  "hot_stars_same_windows": {
+   "7279": 4.55,
+   "7520": 3.6,
+   "8168": 3.48,
+   "8514": 3.49,
+   "8544": 3.47,
+   "12586": 3.2,
+   "13057": 2.29,
+   "14275": 2.96,
+   "15400": 1.74
+  }
+ },
+ "second_lines": {
+  "4302505002297183872": {
+   "formal_sigma": 5.9,
+   "K2": 120.0,
+   "light": 0.109,
+   "fast_visits_sigma": 3.6,
+   "wrong_phase_sigma_median_max": [
+    4.2,
+    4.8
+   ]
+  },
+  "579721530130028032": {
+   "formal_sigma": 12.7,
+   "K2": 60.0,
+   "light": 0.104,
+   "fast_visits_sigma": 11.6,
+   "wrong_phase_sigma_median_max": [
+    11.1,
+    12.4
+   ]
+  },
+  "5614271783517764480": {
+   "formal_sigma": 8.8,
+   "K2": 80.0,
+   "light": 0.084,
+   "fast_visits_sigma": 8.2,
+   "wrong_phase_sigma_median_max": [
+    6.9,
+    8.5
+   ]
+  }
+ },
+ "second_lines_control_binaries_formal_sigma": [
+  -0.1,
+  1.0,
+  1.3,
+  1.9,
+  2.0,
+  2.1,
+  3.3,
+  3.9,
+  4.0,
+  4.3,
+  4.9,
+  5.6,
+  6.3,
+  10.0,
+  10.7,
+  13.7
+ ],
+ "tidal_blue_over_red_ordinary_ellipsoidal_binaries": {
+  "397580831921270656": 1.175,
+  "5741997268999945600": 1.215,
+  "6033093797087297408": 1.248,
+  "5839680566378477056": 1.185,
+  "5303654525991887360": 1.134,
+  "5332680567834676608": 1.333,
+  "1944667222046188288": 1.12,
+  "5953229262521154048": 0.986,
+  "2097260709923351424": 1.203,
+  "2081696259541159680": 1.229
+ }
+}
