@@ -1,0 +1,121 @@
+{
+ "orbits": {
+  "579721530130028032": {
+   "P_gaia": 12.2489,
+   "K1": 78.92,
+   "K1_err": 0.94,
+   "f_M": 0.624,
+   "rms": 2.8
+  },
+  "4302505002297183872": {
+   "P_gaia": 15.3281,
+   "K1": 92.14,
+   "K1_err": 3.16,
+   "f_M": 1.242,
+   "rms": 8.7
+  },
+  "5614271783517764480": {
+   "P_gaia": 20.8707,
+   "K1": 68.99,
+   "K1_err": 1.05,
+   "f_M": 0.71,
+   "rms": 6.4
+  }
+ },
+ "drift_5614271783517764480": {
+  "yearly": [
+   {
+    "year": 2014,
+    "visits": 3,
+    "mean_velocity": 61.0,
+    "err": 2.2
+   },
+   {
+    "year": 2015,
+    "visits": 15,
+    "mean_velocity": 60.5,
+    "err": 1.7
+   },
+   {
+    "year": 2016,
+    "visits": 11,
+    "mean_velocity": 60.9,
+    "err": 1.2
+   },
+   {
+    "year": 2017,
+    "visits": 14,
+    "mean_velocity": 61.4,
+    "err": 1.8
+   },
+   {
+    "year": 2018,
+    "visits": 15,
+    "mean_velocity": 63.8,
+    "err": 1.0
+   },
+   {
+    "year": 2019,
+    "visits": 16,
+    "mean_velocity": 66.1,
+    "err": 2.1
+   },
+   {
+    "year": 2020,
+    "visits": 3,
+    "mean_velocity": 61.6,
+    "err": 2.4
+   }
+  ],
+  "first_to_last_year_change": 0.6,
+  "outer_orbit_semi_amplitude_from_sky_motion": 3.62
+ },
+ "roche_lobe_minimum_masses_edge_on": {
+  "4302505002297183872": {
+   "giant_radius": 9.6,
+   "giant_at_least": 0.53,
+   "companion_at_least": 1.99
+  },
+  "579721530130028032": {
+   "giant_radius": 7.1,
+   "giant_at_least": 0.34,
+   "companion_at_least": 1.07
+  },
+  "5614271783517764480 (DR4 distance, smallest radius)": {
+   "giant_radius": 15.2,
+   "giant_at_least": 1.08,
+   "companion_at_least": 1.81
+  }
+ },
+ "hydrogen_line_from_stacked_epochs": {
+  "controls": 16,
+  "control_median_depth": -0.0091,
+  "control_robust_sd": 0.0065,
+  "targets": {
+   "4302505002297183872": {
+    "depth": 0.0007,
+    "in_control_sd": 1.5,
+    "rise_with_25pc_8514K_star": 0.024,
+    "rise_with_40pc_13057K_star": 0.0316,
+    "sigma_against_25pc_8514K": 2.2,
+    "sigma_against_40pc_13057K": 3.3
+   },
+   "579721530130028032": {
+    "depth": -0.0136,
+    "in_control_sd": -0.7,
+    "rise_with_25pc_8514K_star": 0.0276,
+    "rise_with_40pc_13057K_star": 0.0373,
+    "sigma_against_25pc_8514K": 4.9,
+    "sigma_against_40pc_13057K": 6.4
+   },
+   "5614271783517764480": {
+    "depth": -0.0121,
+    "in_control_sd": -0.4,
+    "rise_with_25pc_8514K_star": 0.0272,
+    "rise_with_40pc_13057K_star": 0.0367,
+    "sigma_against_25pc_8514K": 4.6,
+    "sigma_against_40pc_13057K": 6.1
+   }
+  }
+ }
+}
