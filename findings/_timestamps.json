@@ -7994,6 +7994,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "gaia-dr4-three-non-vcc-ellipsoidal-compact-companions/hot-companion-test-and-third-bodies": {
+      "at": "2026-12-19T14:18:51Z",
+      "sha": "c79ad8b"
+    },
     "gaia-dr4-two-bright-ellipsoidal-ns-candidates/rvs-astrometry-and-uv-audit": {
       "at": "2026-12-15T21:02:52Z",
       "sha": "9c58737"
@@ -9474,6 +9478,9 @@
     "gaia-dr4-supp-3541072618542895232/three-epoch-orbits-and-flux-limits": [
       "findings/followups/gaia-dr4-supp-3541072618542895232/assets/three-epoch-orbits-and-flux-limits/orbits.webp"
     ],
+    "gaia-dr4-three-non-vcc-ellipsoidal-compact-companions/hot-companion-test-and-third-bodies": [
+      "findings/followups/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions/assets/hot-companion-test-and-third-bodies/figure.webp"
+    ],
     "gaia-dr4-two-bright-ellipsoidal-ns-candidates/rvs-astrometry-and-uv-audit": [
       "findings/followups/gaia-dr4-two-bright-ellipsoidal-ns-candidates/assets/rvs-astrometry-and-uv-audit/figure.webp"
     ],
@@ -9904,6 +9911,7 @@
     ]
   },
   "prs": {
+    "1": "/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions#followup-hot-companion-test-and-third-bodies",
     "26": "/tyc-5538-1204-1",
     "27": "/hermes-fashi-j050141",
     "32": "/vrg52a",
