@@ -1,0 +1,778 @@
+{
+ "orbits": {
+  "6772575122655104640": {
+   "visits": 16,
+   "P": 14.923,
+   "P_err": 0.0012,
+   "K1": 80.76,
+   "K1_err": 1.63,
+   "gamma": -54.49,
+   "extra_scatter": 2.92,
+   "f_M": 0.814,
+   "circular_chi2": 12.0,
+   "eccentric_fit": {
+    "K1": 85.35,
+    "K1_err": 3.95,
+    "e": 0.113,
+    "e_err": 0.045,
+    "chi2": 6.1,
+    "f_M": 0.943
+   },
+   "gaia_catalogue": {
+    "P": 14.926,
+    "e": 0.128,
+    "e_err": 0.04,
+    "K1": 87.01,
+    "K1_err": 3.37,
+    "flags": 0
+   }
+  },
+  "4298051567869380352": {
+   "visits": 33,
+   "P": 15.2041,
+   "P_err": 0.0019,
+   "K1": 73.49,
+   "K1_err": 2.94,
+   "gamma": -34.04,
+   "extra_scatter": 7.85,
+   "f_M": 0.625,
+   "circular_chi2": 29.0,
+   "eccentric_fit": {
+    "K1": 73.85,
+    "K1_err": 3.25,
+    "e": 0.017,
+    "e_err": 0.04,
+    "chi2": 28.8,
+    "f_M": 0.634
+   },
+   "gaia_catalogue": {
+    "P": 15.2046,
+    "e": 0.032,
+    "e_err": 0.046,
+    "K1": 72.53,
+    "K1_err": 3.61,
+    "flags": 268435456
+   }
+  },
+  "6026165022757146624": {
+   "visits": 36,
+   "P": 14.6043,
+   "P_err": 0.0026,
+   "K1": 61.58,
+   "K1_err": 2.05,
+   "gamma": 8.79,
+   "extra_scatter": 5.02,
+   "f_M": 0.353,
+   "circular_chi2": 32.0,
+   "eccentric_fit": {
+    "K1": 61.95,
+    "K1_err": 2.12,
+    "e": 0.021,
+    "e_err": 0.032,
+    "chi2": 31.4,
+    "f_M": 0.36
+   },
+   "gaia_catalogue": {
+    "P": 14.5983,
+    "e": 0.035,
+    "e_err": 0.04,
+    "K1": 64.58,
+    "K1_err": 1.88,
+    "flags": 268435456
+   }
+  }
+ },
+ "extra_gaia_solutions": {
+  "astrometry_origin": {
+   "6026165022757146624": "all_source_astrometry",
+   "6772575122655104640": "all_source_astrometry",
+   "4298051567869380352": "all_source_astrometry"
+  },
+  "nss_solutions": {
+   "6772575122655104640": [
+    "SB1"
+   ],
+   "4298051567869380352": [
+    "SB1"
+   ],
+   "6026165022757146624": [
+    "SB1"
+   ]
+  },
+  "acceleration_solutions": [],
+  "ruwe": {
+   "6026165022757146624": 1.012,
+   "6772575122655104640": 0.993,
+   "4298051567869380352": 0.98
+  }
+ },
+ "dust": {
+  "6772575122655104640": {
+   "EBV_SandF": 0.1086,
+   "EBV_SFD": 0.1263,
+   "A_G_gaia": 0.29,
+   "galactic_latitude": -16.3
+  },
+  "4298051567869380352": {
+   "EBV_SandF": 0.264,
+   "EBV_SFD": 0.307,
+   "A_G_gaia": 1.08,
+   "galactic_latitude": -8.8
+  },
+  "6026165022757146624": {
+   "EBV_SandF": 0.5266,
+   "EBV_SFD": 0.6123,
+   "A_G_gaia": 1.79,
+   "galactic_latitude": 6.6
+  }
+ },
+ "radius": {
+  "6772575122655104640": {
+   "teff": 4638,
+   "parallax": 0.6457,
+   "parallax_error": 0.0069,
+   "A_G_range": [
+    0.27,
+    0.29
+   ],
+   "R_median": 9.99,
+   "R_68": [
+    9.16,
+    10.97
+   ],
+   "parent_R1": 9.2
+  },
+  "4298051567869380352": {
+   "teff": 4833,
+   "parallax": 0.4094,
+   "parallax_error": 0.0107,
+   "A_G_range": [
+    0.65,
+    1.08
+   ],
+   "R_median": 9.02,
+   "R_68": [
+    8.15,
+    10.02
+   ],
+   "parent_R1": 8.5
+  },
+  "6026165022757146624": {
+   "teff": 4809,
+   "parallax": 0.5107,
+   "parallax_error": 0.0125,
+   "A_G_range": [
+    1.31,
+    1.79
+   ],
+   "R_median": 9.08,
+   "R_68": [
+    8.16,
+    10.14
+   ],
+   "parent_R1": 9.01
+  }
+ },
+ "light_curves_ppt": {
+  "6772575122655104640": {
+   "g": {
+    "n": 58,
+    "one_per_orbit_cos": -5.4,
+    "sin": -1.3,
+    "err": 4.0,
+    "tidal_2f": 62.4,
+    "tidal_err": 4.0,
+    "tidal_phase_deg": 178.4
+   },
+   "bp": {
+    "n": 57,
+    "one_per_orbit_cos": -6.4,
+    "sin": -1.3,
+    "err": 5.5,
+    "tidal_2f": 63.6,
+    "tidal_err": 5.6,
+    "tidal_phase_deg": 178.2
+   },
+   "rp": {
+    "n": 57,
+    "one_per_orbit_cos": -5.0,
+    "sin": -2.0,
+    "err": 3.1,
+    "tidal_2f": 59.1,
+    "tidal_err": 3.2,
+    "tidal_phase_deg": 177.8
+   },
+   "tidal_blue_over_red": 1.076
+  },
+  "4298051567869380352": {
+   "g": {
+    "n": 84,
+    "one_per_orbit_cos": 1.8,
+    "sin": -6.3,
+    "err": 1.8,
+    "tidal_2f": 54.9,
+    "tidal_err": 2.1,
+    "tidal_phase_deg": -178.1
+   },
+   "bp": {
+    "n": 75,
+    "one_per_orbit_cos": 1.7,
+    "sin": -8.3,
+    "err": 2.6,
+    "tidal_2f": 58.2,
+    "tidal_err": 3.1,
+    "tidal_phase_deg": -177.8
+   },
+   "rp": {
+    "n": 77,
+    "one_per_orbit_cos": 2.1,
+    "sin": -3.3,
+    "err": 2.0,
+    "tidal_2f": 53.6,
+    "tidal_err": 2.4,
+    "tidal_phase_deg": -178.1
+   },
+   "tidal_blue_over_red": 1.086
+  },
+  "6026165022757146624": {
+   "g": {
+    "n": 78,
+    "one_per_orbit_cos": -0.7,
+    "sin": -4.1,
+    "err": 1.8,
+    "tidal_2f": 41.1,
+    "tidal_err": 1.7,
+    "tidal_phase_deg": 176.5
+   },
+   "bp": {
+    "n": 76,
+    "one_per_orbit_cos": -2.5,
+    "sin": -7.3,
+    "err": 3.3,
+    "tidal_2f": 46.6,
+    "tidal_err": 3.0,
+    "tidal_phase_deg": 171.0
+   },
+   "rp": {
+    "n": 73,
+    "one_per_orbit_cos": -1.3,
+    "sin": -3.5,
+    "err": 1.9,
+    "tidal_2f": 37.6,
+    "tidal_err": 1.7,
+    "tidal_phase_deg": 176.3
+   },
+   "tidal_blue_over_red": 1.239
+  }
+ },
+ "largest_tidal_signal_ppt_at_parent_fill": {
+  "6772575122655104640": 87.5,
+  "4298051567869380352": 28.7,
+  "6026165022757146624": 34.3
+ },
+ "masses_95pc_dark_companion": {
+  "6772575122655104640": {
+   "all": {
+    "giant": [
+     0.66,
+     1.17,
+     1.93
+    ],
+    "companion": [
+     1.72,
+     2.24,
+     2.88
+    ],
+    "tilt": [
+     55.0,
+     75.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.72,
+     0.81,
+     0.91
+    ],
+    "best_tidal_model_ppt": 61.5,
+    "effective_samples": 111948
+   },
+   "without tidal signal": {
+    "giant": [
+     0.52,
+     1.24,
+     2.9
+    ],
+    "companion": [
+     1.55,
+     2.32,
+     3.21
+    ],
+    "tilt": [
+     56.0,
+     77.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.55,
+     0.79,
+     0.99
+    ],
+    "best_tidal_model_ppt": null,
+    "effective_samples": 488775
+   },
+   "without line width": {
+    "giant": [
+     0.58,
+     1.12,
+     1.93
+    ],
+    "companion": [
+     1.7,
+     2.24,
+     2.88
+    ],
+    "tilt": [
+     54.0,
+     73.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.72,
+     0.81,
+     0.91
+    ],
+    "best_tidal_model_ppt": 61.5,
+    "effective_samples": 117211
+   }
+  },
+  "4298051567869380352": {
+   "all": {
+    "giant": [
+     0.42,
+     0.86,
+     1.54
+    ],
+    "companion": [
+     1.25,
+     1.73,
+     2.34
+    ],
+    "tilt": [
+     54.0,
+     73.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.7,
+     0.78,
+     0.88
+    ],
+    "best_tidal_model_ppt": 54.4,
+    "effective_samples": 106749
+   },
+   "without tidal signal": {
+    "giant": [
+     0.32,
+     0.87,
+     2.26
+    ],
+    "companion": [
+     1.11,
+     1.75,
+     2.61
+    ],
+    "tilt": [
+     54.0,
+     75.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.52,
+     0.78,
+     0.99
+    ],
+    "best_tidal_model_ppt": null,
+    "effective_samples": 544867
+   },
+   "without line width": {
+    "giant": [
+     0.42,
+     0.86,
+     1.54
+    ],
+    "companion": [
+     1.25,
+     1.73,
+     2.34
+    ],
+    "tilt": [
+     54.0,
+     73.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.7,
+     0.78,
+     0.88
+    ],
+    "best_tidal_model_ppt": 54.4,
+    "effective_samples": 106749
+   }
+  },
+  "6026165022757146624": {
+   "all": {
+    "giant": [
+     0.5,
+     1.04,
+     1.89
+    ],
+    "companion": [
+     0.98,
+     1.4,
+     1.83
+    ],
+    "tilt": [
+     49.0,
+     71.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.66,
+     0.75,
+     0.86
+    ],
+    "best_tidal_model_ppt": 40.7,
+    "effective_samples": 117809
+   },
+   "without tidal signal": {
+    "giant": [
+     0.35,
+     1.01,
+     2.73
+    ],
+    "companion": [
+     0.81,
+     1.39,
+     2.04
+    ],
+    "tilt": [
+     49.0,
+     74.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.49,
+     0.76,
+     0.99
+    ],
+    "best_tidal_model_ppt": null,
+    "effective_samples": 659434
+   },
+   "without line width": {
+    "giant": [
+     0.5,
+     1.04,
+     1.89
+    ],
+    "companion": [
+     0.98,
+     1.4,
+     1.83
+    ],
+    "tilt": [
+     49.0,
+     71.0,
+     89.0
+    ],
+    "lobe_filling": [
+     0.66,
+     0.75,
+     0.86
+    ],
+    "best_tidal_model_ppt": 40.7,
+    "effective_samples": 117809
+   }
+  }
+ },
+ "hydrogen_line": {
+  "single_giants": 70,
+  "scatter_single_giants": 0.033,
+  "control_binaries": 39,
+  "control_median": -0.047,
+  "control_robust_sd": 0.066,
+  "control_residuals": [
+   -0.259,
+   0.244,
+   -0.142,
+   -0.073,
+   -0.071,
+   -0.122,
+   -0.047,
+   -0.066,
+   0.069,
+   -0.076,
+   0.006,
+   -0.035,
+   -0.085,
+   -0.029,
+   0.058,
+   -0.008,
+   -0.133,
+   -0.011,
+   0.079,
+   -0.151,
+   -0.074,
+   -0.363,
+   -0.063,
+   -0.135,
+   -0.057,
+   -0.044,
+   -0.044,
+   -0.005,
+   -0.003,
+   -0.129,
+   -0.02,
+   -0.503,
+   -0.136,
+   -0.038,
+   -0.069,
+   0.025,
+   0.049,
+   0.027,
+   0.143
+  ],
+  "targets": {
+   "6772575122655104640": {
+    "residual": 0.038,
+    "noise_from_visits": 0.096,
+    "in_control_sd": 0.7,
+    "normal_star_companion": {
+     "1.5": {
+      "light_share_860nm": [
+       0.072,
+       0.099
+      ],
+      "expected_rise": [
+       0.072,
+       0.101
+      ],
+      "sigma_against": [
+       -0.1,
+       0.1
+      ]
+     },
+     "1.7": {
+      "light_share_860nm": [
+       0.102,
+       0.14
+      ],
+      "expected_rise": [
+       0.104,
+       0.143
+      ],
+      "sigma_against": [
+       0.2,
+       0.5
+      ]
+     },
+     "1.9": {
+      "light_share_860nm": [
+       0.139,
+       0.188
+      ],
+      "expected_rise": [
+       0.219,
+       0.296
+      ],
+      "sigma_against": [
+       1.1,
+       1.8
+      ]
+     },
+     "2.0": {
+      "light_share_860nm": [
+       0.166,
+       0.222
+      ],
+      "expected_rise": [
+       0.241,
+       0.322
+      ],
+      "sigma_against": [
+       1.3,
+       2.0
+      ]
+     },
+     "2.5": {
+      "light_share_860nm": [
+       0.287,
+       0.366
+      ],
+      "expected_rise": [
+       0.497,
+       0.634
+      ],
+      "sigma_against": [
+       3.5,
+       4.7
+      ]
+     }
+    }
+   },
+   "4298051567869380352": {
+    "residual": -0.055,
+    "noise_from_visits": 0.177,
+    "in_control_sd": -0.0,
+    "normal_star_companion": {
+     "1.5": {
+      "light_share_860nm": [
+       0.074,
+       0.107
+      ],
+      "expected_rise": [
+       0.074,
+       0.108
+      ],
+      "sigma_against": [
+       0.4,
+       0.6
+      ]
+     },
+     "1.7": {
+      "light_share_860nm": [
+       0.105,
+       0.151
+      ],
+      "expected_rise": [
+       0.107,
+       0.154
+      ],
+      "sigma_against": [
+       0.6,
+       0.9
+      ]
+     },
+     "1.9": {
+      "light_share_860nm": [
+       0.142,
+       0.201
+      ],
+      "expected_rise": [
+       0.224,
+       0.316
+      ],
+      "sigma_against": [
+       1.2,
+       1.7
+      ]
+     },
+     "2.0": {
+      "light_share_860nm": [
+       0.17,
+       0.237
+      ],
+      "expected_rise": [
+       0.247,
+       0.343
+      ],
+      "sigma_against": [
+       1.3,
+       1.9
+      ]
+     },
+     "2.5": {
+      "light_share_860nm": [
+       0.294,
+       0.386
+      ],
+      "expected_rise": [
+       0.508,
+       0.668
+      ],
+      "sigma_against": [
+       2.7,
+       3.6
+      ]
+     }
+    }
+   },
+   "6026165022757146624": {
+    "residual": -0.039,
+    "noise_from_visits": 0.197,
+    "in_control_sd": 0.0,
+    "normal_star_companion": {
+     "1.5": {
+      "light_share_860nm": [
+       0.073,
+       0.109
+      ],
+      "expected_rise": [
+       0.074,
+       0.11
+      ],
+      "sigma_against": [
+       0.3,
+       0.5
+      ]
+     },
+     "1.7": {
+      "light_share_860nm": [
+       0.104,
+       0.153
+      ],
+      "expected_rise": [
+       0.107,
+       0.156
+      ],
+      "sigma_against": [
+       0.5,
+       0.7
+      ]
+     },
+     "1.9": {
+      "light_share_860nm": [
+       0.142,
+       0.203
+      ],
+      "expected_rise": [
+       0.223,
+       0.32
+      ],
+      "sigma_against": [
+       1.0,
+       1.5
+      ]
+     },
+     "2.0": {
+      "light_share_860nm": [
+       0.17,
+       0.24
+      ],
+      "expected_rise": [
+       0.246,
+       0.347
+      ],
+      "sigma_against": [
+       1.1,
+       1.6
+      ]
+     },
+     "2.5": {
+      "light_share_860nm": [
+       0.292,
+       0.389
+      ],
+      "expected_rise": [
+       0.506,
+       0.674
+      ],
+      "sigma_against": [
+       2.4,
+       3.2
+      ]
+     }
+    }
+   }
+  }
+ }
+}

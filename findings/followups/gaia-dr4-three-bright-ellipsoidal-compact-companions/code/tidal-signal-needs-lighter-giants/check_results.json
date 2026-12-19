@@ -1,0 +1,79 @@
+{
+ "orbits": {
+  "6772575122655104640": {
+   "P_gaia": 14.926,
+   "K1": 79.53,
+   "K1_err": 2.37,
+   "f_M": 0.778,
+   "eccentricity_first_order": 0.178,
+   "probability_circular": 0.049
+  },
+  "4298051567869380352": {
+   "P_gaia": 15.2046,
+   "K1": 73.27,
+   "K1_err": 2.58,
+   "f_M": 0.62,
+   "eccentricity_first_order": 0.05,
+   "probability_circular": 0.84
+  },
+  "6026165022757146624": {
+   "P_gaia": 14.5983,
+   "K1": 63.05,
+   "K1_err": 2.6,
+   "f_M": 0.379,
+   "eccentricity_first_order": 0.147,
+   "probability_circular": 0.262
+  }
+ },
+ "tidal_formula": {
+  "6772575122655104640": {
+   "observed_ppt": 62.4,
+   "largest_at_parent_mass_and_radius": 48.6,
+   "parent_lobe_filling": 0.78,
+   "largest_giant_mass_that_works": 1.27,
+   "companion_at_that_mass_edge_on": 2.1
+  },
+  "4298051567869380352": {
+   "observed_ppt": 54.9,
+   "largest_at_parent_mass_and_radius": 14.9,
+   "parent_lobe_filling": 0.55,
+   "largest_giant_mass_that_works": 1.04,
+   "companion_at_that_mass_edge_on": 1.66
+  },
+  "6026165022757146624": {
+   "observed_ppt": 41.1,
+   "largest_at_parent_mass_and_radius": 16.1,
+   "parent_lobe_filling": 0.58,
+   "largest_giant_mass_that_works": 1.3,
+   "companion_at_that_mass_edge_on": 1.36
+  }
+ },
+ "hydrogen_line_from_stacked_epochs": {
+  "controls": 16,
+  "control_median_depth": -0.0091,
+  "control_robust_sd": 0.0065,
+  "targets": {
+   "6772575122655104640": {
+    "depth": -0.0049,
+    "noise_from_visits": 0.0066,
+    "in_combined_sd": 0.5,
+    "rise_with_20pc_8514K_star": 0.0204,
+    "sigma_against_it": 1.7
+   },
+   "4298051567869380352": {
+    "depth": -0.0236,
+    "noise_from_visits": 0.0126,
+    "in_combined_sd": -1.0,
+    "rise_with_20pc_8514K_star": 0.0241,
+    "sigma_against_it": 2.7
+   },
+   "6026165022757146624": {
+    "depth": -0.0129,
+    "noise_from_visits": 0.0147,
+    "in_combined_sd": -0.2,
+    "rise_with_20pc_8514K_star": 0.0219,
+    "sigma_against_it": 1.6
+   }
+  }
+ }
+}
