@@ -1,0 +1,553 @@
+{
+ "rv_fit": {
+  "n": 31,
+  "gamma": 11.43,
+  "gamma_err": 0.22,
+  "K": 19.91,
+  "K_err": 0.54,
+  "chi2": 25.9,
+  "dof": 29,
+  "K_expected_if_dark": 20.3,
+  "K_dr4": 19.906425633835937,
+  "K_dr4_err": 0.44217435,
+  "parallax_bias_corrected": 12.8019
+ },
+ "mass": {
+  "MKs": [
+   4.7842
+  ],
+  "M1_mann": [
+   0.6156,
+   0.6283,
+   0.6411
+  ],
+  "mass_function_Msun": [
+   0.3889,
+   0.4202,
+   0.4534
+  ],
+  "M2_from_velocities": [
+   0.9712,
+   1.0166,
+   1.0634,
+   1.112,
+   1.1632
+  ],
+  "P_M2_below_1": 0.088,
+  "M2_from_positions": [
+   1.084,
+   1.0998,
+   1.1156
+  ],
+  "light_share_G": [
+   -0.0256,
+   -0.0124,
+   0.0009,
+   0.014,
+   0.027
+  ],
+  "parallax_from_orbit_mas": [
+   12.7879,
+   13.0581,
+   13.337
+  ],
+  "parallax_gaia_corrected": 12.802,
+  "light_share_physical_95": 0.0189,
+  "fraction_draws_beta_nonnegative": 0.1765,
+  "M2_for_flame_M1": {
+   "0.725": [
+    1.0834,
+    1.1311,
+    1.1808
+   ],
+   "0.765": [
+    1.1099,
+    1.1584,
+    1.2089
+   ]
+  }
+ },
+ "ordinary_companions": {
+  "M_G_system": 6.952,
+  "M2_min_drawn": 0.868,
+  "single_star_light_share": [
+   0.7839,
+   0.7839
+  ],
+  "equal_pair_light_share": [
+   0.217,
+   0.2787,
+   0.3226,
+   0.3694
+  ],
+  "fraction_of_draws_pair_allowed": 0.0,
+  "max_M_dwarf_2sigma": 0.208,
+  "min_WD_mass_2sigma": 0.856,
+  "max_M_dwarf_3sigma": 0.267,
+  "min_WD_mass_3sigma": 0.796,
+  "max_M_dwarf_physical95": 0.228,
+  "min_WD_mass_physical95": 0.836
+ },
+ "fixed_MKs": {
+  "n": 4024,
+  "star_MKs": 4.783,
+  "star_dr3_parallax_not_used": 11.74206770816184,
+  "bp_rp": {
+   "star": 1.221,
+   "median": 1.655,
+   "p16_p84": [
+    1.5407,
+    1.7862
+   ],
+   "percent_of_sample_below_star": 0.4
+  },
+  "G_Ks": {
+   "star": 2.145,
+   "median": 2.729,
+   "p16_p84": [
+    2.5859,
+    2.9004
+   ],
+   "percent_of_sample_below_star": 0.4
+  },
+  "J_Ks": {
+   "star": 0.644,
+   "median": 0.794,
+   "p16_p84": [
+    0.754,
+    0.837
+   ],
+   "percent_of_sample_below_star": 0.77
+  },
+  "M_G": {
+   "star": 6.929,
+   "median": 7.511,
+   "p16_p84": [
+    7.3308,
+    7.7171
+   ],
+   "percent_of_sample_below_star": 0.47
+  }
+ },
+ "same_colour": {
+  "n": 1157,
+  "median_M_G": 6.385,
+  "star_M_G": 6.952,
+  "star_minus_median": 0.567,
+  "percent_fainter_than_star": 0.78,
+  "parallax_needed_for_median_brightness": 9.859,
+  "fraction_orbit_parallax_draws_below_that": 0.0,
+  "sigma_of_that_gap": 11.6
+ },
+ "uv": {
+  "star": {
+   "nuv": 16.4962387,
+   "nuv_err": 0.016243672,
+   "fuv": 18.2444,
+   "fuv_err": 0.07960748,
+   "sep_arcsec": 0.478,
+   "nuv_minus_G": 5.08,
+   "fuv_minus_G": 6.829,
+   "fuv_minus_nuv": 1.748
+  },
+  "neighbours_with_nuv": 554,
+  "neighbours_fuv_detected": 62,
+  "nuv_minus_G_median": 8.06,
+  "nuv_minus_G_p2.5_p97.5": [
+   6.6315,
+   8.437
+  ],
+  "n_neighbours_as_bright_in_nuv": 4,
+  "nuv_excess_factor": 15.6,
+  "fuv_minus_G_min": 5.216,
+  "fuv_minus_nuv_min": 0.761,
+  "fuv_minus_nuv_median": 3.998,
+  "n_neighbours_as_bright_in_fuv": 2,
+  "neighbours_as_bright_in_fuv": [
+   {
+    "source_id": "4226332451596335616",
+    "fuv_minus_G": 5.22,
+    "fuv_minus_nuv": 1.2
+   },
+   {
+    "source_id": "5178645791972640128",
+    "fuv_minus_G": 6.3,
+    "fuv_minus_nuv": 0.76
+   }
+  ],
+  "n_neighbours_fuv_minus_nuv_below_2": 2,
+  "fuv_minus_G_brightest_ordinary": 9.287,
+  "excess_uJy": {
+   "nuv": 856.4,
+   "nuv_err": 18.8,
+   "fuv": 173.4,
+   "fuv_err": 16.4
+  },
+  "distance_pc": 78.11,
+  "companion_abs_mag": {
+   "NUV": 12.105,
+   "NUV_err": 0.024,
+   "FUV": 13.839,
+   "FUV_err": 0.103,
+   "FUV_minus_NUV": 1.734
+  }
+ },
+ "single_DA": [
+  {
+   "mass": 0.2,
+   "teff": 9460,
+   "chi2": 127.7,
+   "FUV_minus_NUV_model": 2.88,
+   "G_share_percent": 2.76,
+   "cooling_age_Myr": 72
+  },
+  {
+   "mass": 0.3,
+   "teff": 10280,
+   "chi2": 15.1,
+   "FUV_minus_NUV_model": 2.11,
+   "G_share_percent": 2.04,
+   "cooling_age_Myr": 256
+  },
+  {
+   "mass": 0.4,
+   "teff": 10810,
+   "chi2": 0.8,
+   "FUV_minus_NUV_model": 1.65,
+   "G_share_percent": 1.66,
+   "cooling_age_Myr": 311
+  },
+  {
+   "mass": 0.5,
+   "teff": 11290,
+   "chi2": 19.9,
+   "FUV_minus_NUV_model": 1.3,
+   "G_share_percent": 1.41,
+   "cooling_age_Myr": 360
+  },
+  {
+   "mass": 0.6,
+   "teff": 11780,
+   "chi2": 54.4,
+   "FUV_minus_NUV_model": 1.01,
+   "G_share_percent": 1.22,
+   "cooling_age_Myr": 408
+  },
+  {
+   "mass": 0.7,
+   "teff": 12280,
+   "chi2": 102.4,
+   "FUV_minus_NUV_model": 0.75,
+   "G_share_percent": 1.06,
+   "cooling_age_Myr": 460
+  },
+  {
+   "mass": 0.8,
+   "teff": 12900,
+   "chi2": 160.6,
+   "FUV_minus_NUV_model": 0.47,
+   "G_share_percent": 0.92,
+   "cooling_age_Myr": 508
+  },
+  {
+   "mass": 0.9,
+   "teff": 13750,
+   "chi2": 229.6,
+   "FUV_minus_NUV_model": 0.18,
+   "G_share_percent": 0.8,
+   "cooling_age_Myr": 551
+  },
+  {
+   "mass": 1.0,
+   "teff": 14820,
+   "chi2": 279.7,
+   "FUV_minus_NUV_model": -0.02,
+   "G_share_percent": 0.7,
+   "cooling_age_Myr": 590
+  },
+  {
+   "mass": 1.1,
+   "teff": 16190,
+   "chi2": 320.8,
+   "FUV_minus_NUV_model": -0.15,
+   "G_share_percent": 0.59,
+   "cooling_age_Myr": 633
+  },
+  {
+   "mass": 1.2,
+   "teff": 18180,
+   "chi2": 360.3,
+   "FUV_minus_NUV_model": -0.27,
+   "G_share_percent": 0.48,
+   "cooling_age_Myr": 765
+  },
+  {
+   "mass": 1.3,
+   "teff": 21740,
+   "chi2": 416.5,
+   "FUV_minus_NUV_model": -0.42,
+   "G_share_percent": 0.36,
+   "cooling_age_Myr": 757
+  }
+ ],
+ "single_DB": [
+  {
+   "mass": 0.2,
+   "teff": 9750,
+   "chi2": 3.3,
+   "FUV_minus_NUV_model": 1.92,
+   "G_share_percent": 2.38,
+   "cooling_age_Myr": 83
+  },
+  {
+   "mass": 0.3,
+   "teff": 10570,
+   "chi2": 1.0,
+   "FUV_minus_NUV_model": 1.63,
+   "G_share_percent": 1.8,
+   "cooling_age_Myr": 261
+  },
+  {
+   "mass": 0.4,
+   "teff": 11150,
+   "chi2": 7.0,
+   "FUV_minus_NUV_model": 1.46,
+   "G_share_percent": 1.51,
+   "cooling_age_Myr": 306
+  },
+  {
+   "mass": 0.5,
+   "teff": 11690,
+   "chi2": 15.5,
+   "FUV_minus_NUV_model": 1.32,
+   "G_share_percent": 1.31,
+   "cooling_age_Myr": 350
+  },
+  {
+   "mass": 0.6,
+   "teff": 12200,
+   "chi2": 25.7,
+   "FUV_minus_NUV_model": 1.2,
+   "G_share_percent": 1.16,
+   "cooling_age_Myr": 398
+  },
+  {
+   "mass": 0.7,
+   "teff": 12760,
+   "chi2": 37.9,
+   "FUV_minus_NUV_model": 1.09,
+   "G_share_percent": 1.03,
+   "cooling_age_Myr": 451
+  },
+  {
+   "mass": 0.8,
+   "teff": 13380,
+   "chi2": 52.3,
+   "FUV_minus_NUV_model": 0.97,
+   "G_share_percent": 0.91,
+   "cooling_age_Myr": 505
+  },
+  {
+   "mass": 0.9,
+   "teff": 14080,
+   "chi2": 69.9,
+   "FUV_minus_NUV_model": 0.86,
+   "G_share_percent": 0.81,
+   "cooling_age_Myr": 557
+  },
+  {
+   "mass": 1.0,
+   "teff": 14980,
+   "chi2": 92.9,
+   "FUV_minus_NUV_model": 0.72,
+   "G_share_percent": 0.71,
+   "cooling_age_Myr": 603
+  },
+  {
+   "mass": 1.1,
+   "teff": 16220,
+   "chi2": 123.4,
+   "FUV_minus_NUV_model": 0.57,
+   "G_share_percent": 0.62,
+   "cooling_age_Myr": 687
+  },
+  {
+   "mass": 1.2,
+   "teff": 18140,
+   "chi2": 168.1,
+   "FUV_minus_NUV_model": 0.37,
+   "G_share_percent": 0.52,
+   "cooling_age_Myr": 766
+  },
+  {
+   "mass": 1.3,
+   "teff": 22040,
+   "chi2": 243.3,
+   "FUV_minus_NUV_model": 0.09,
+   "G_share_percent": 0.41,
+   "cooling_age_Myr": 670
+  }
+ ],
+ "double_DA": {
+  "total_mass": 1.063,
+  "fits": [
+   {
+    "m1": 0.3,
+    "m2": 0.76,
+    "chi2": 0.0,
+    "teff1": 8720,
+    "teff2": 11670,
+    "G_share_percent": 1.99
+   },
+   {
+    "m1": 0.32,
+    "m2": 0.74,
+    "chi2": 0.0,
+    "teff1": 8760,
+    "teff2": 11610,
+    "G_share_percent": 1.96
+   },
+   {
+    "m1": 0.34,
+    "m2": 0.72,
+    "chi2": 0.0,
+    "teff1": 8800,
+    "teff2": 11550,
+    "G_share_percent": 1.94
+   },
+   {
+    "m1": 0.36,
+    "m2": 0.7,
+    "chi2": 0.0,
+    "teff1": 8820,
+    "teff2": 11500,
+    "G_share_percent": 1.92
+   },
+   {
+    "m1": 0.38,
+    "m2": 0.68,
+    "chi2": 0.0,
+    "teff1": 8840,
+    "teff2": 11460,
+    "G_share_percent": 1.89
+   },
+   {
+    "m1": 0.4,
+    "m2": 0.66,
+    "chi2": 0.0,
+    "teff1": 8860,
+    "teff2": 11410,
+    "G_share_percent": 1.87
+   },
+   {
+    "m1": 0.42,
+    "m2": 0.64,
+    "chi2": 0.0,
+    "teff1": 10820,
+    "teff2": 7690,
+    "G_share_percent": 1.89
+   },
+   {
+    "m1": 0.44,
+    "m2": 0.62,
+    "chi2": 0.0,
+    "teff1": 8840,
+    "teff2": 11320,
+    "G_share_percent": 1.85
+   },
+   {
+    "m1": 0.46,
+    "m2": 0.6,
+    "chi2": 0.0,
+    "teff1": 10920,
+    "teff2": 8200,
+    "G_share_percent": 1.87
+   },
+   {
+    "m1": 0.48,
+    "m2": 0.58,
+    "chi2": 0.0,
+    "teff1": 8800,
+    "teff2": 11230,
+    "G_share_percent": 1.84
+   },
+   {
+    "m1": 0.5,
+    "m2": 0.56,
+    "chi2": 0.0,
+    "teff1": 8760,
+    "teff2": 11180,
+    "G_share_percent": 1.84
+   },
+   {
+    "m1": 0.52,
+    "m2": 0.54,
+    "chi2": 0.0,
+    "teff1": 8680,
+    "teff2": 11130,
+    "G_share_percent": 1.84
+   }
+  ],
+  "fraction_of_light_share_draws_at_or_above_lowest_pair_share": 0.0098,
+  "same_among_draws_with_beta_nonnegative": 0.0557
+ },
+ "heavy_WD_plus_active_dwarf": [
+  {
+   "mass": 1.0,
+   "teff_from_FUV": 12470,
+   "K_dwarf_NUV_minus_G_needed": 5.72,
+   "neighbours_that_bright": 5
+  },
+  {
+   "mass": 1.1,
+   "teff_from_FUV": 12920,
+   "K_dwarf_NUV_minus_G_needed": 5.6,
+   "neighbours_that_bright": 5
+  }
+ ],
+ "activity": {
+  "star_index_nm": 0.029692538,
+  "star_err": 0.00094715855,
+  "n_neighbours": 1036,
+  "neighbour_median": 0.0199,
+  "neighbour_p84": 0.0368,
+  "percent_neighbours_higher": 30.6,
+  "halpha_ew_nm": -0.0033018123,
+  "halpha_ew_err": 0.013705514,
+  "gaia_variable_flag": "NON_VARIABLE"
+ },
+ "periastron": [
+  {
+   "n": 1,
+   "jd_tcb": 2460396.04,
+   "date": "2024-03-26",
+   "err_days": 2.5
+  },
+  {
+   "n": 2,
+   "jd_tcb": 2462153.49,
+   "date": "2029-01-16",
+   "err_days": 4.3
+  },
+  {
+   "n": 3,
+   "jd_tcb": 2463910.94,
+   "date": "2033-11-09",
+   "err_days": 6.1
+  }
+ ],
+ "gaia_ap": {
+  "teff_gspspec_calib": 4767.299,
+  "logg_gspspec_calib": 4.8113,
+  "mh_gspspec_calib": -0.05321716,
+  "alphafe_gspspec_calib": -0.0035812624,
+  "teff_gspphot": 4775.7007,
+  "mh_gspphot": 0.0184,
+  "radius_flame": 0.6935003,
+  "lum_flame": 0.22600195,
+  "radius_flame_spec": 0.64058083,
+  "lum_flame_spec": 0.18916611,
+  "mass_flame": 0.7649526,
+  "mass_flame_spec": 0.72468996
+ }
+}
