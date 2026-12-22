@@ -1,0 +1,25 @@
+{
+ "outer orbit": {
+  "P_d": 3563.0,
+  "P_err": 32.0,
+  "e": 0.701,
+  "i_deg": 50.5,
+  "a_from_positions_au": 1.678,
+  "a_from_velocities_au": 1.741,
+  "omega_from_positions_deg": 52.7,
+  "omega_from_velocities_deg": 52.9,
+  "rms_positions_mas": 0.164,
+  "rms_velocities_kms": 0.48
+ },
+ "unseen mass for the fitted bright star": 0.493,
+ "eclipse times": {
+  "n": 38,
+  "largest_difference_from_audit_min": 0.012,
+  "chi2": 22.2
+ },
+ "gap change S32 to S106-109 from steady turning (min)": {
+  "tides": 10.9,
+  "spin": 2.6,
+  "relativity": 5.5
+ }
+}
