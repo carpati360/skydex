@@ -1,0 +1,45 @@
+You are given real measurements of one star system. Please analyse them independently.
+Do NOT search the web and do not try to identify the star. Use only the attached files,
+run real code, and show the main numbers. If something cannot be determined, say so.
+
+FILES (all times are barycentric days on one common zero point)
+1. velocities.csv - line-of-sight speed of the bright star (km/s, positive = moving away).
+   Add 0.2 km/s in quadrature to each error.
+2. positions.csv - sky positions of the light of the system, each measured along one scan
+   direction. Model: along_scan = (dRA* + pmRA*t)*sin(angle) + (dDec + pmDec*t)*cos(angle)
+   + parallax*parallax_factor + orbital motion of the light centre projected on the same
+   direction. Add 0.05 mas in quadrature to each error.
+3. eclipses.csv - two kinds of eclipse seen in the total light: A (short) and B (long).
+   Both repeat about every 5.975 days; in each cycle B comes about 2.5 days before A.
+   Given: mid-time, full width at half depth, and depth in parts per thousand.
+
+OTHER FACTS
+- The bright star has 0.87 +/- 0.05 solar masses (from its brightness and colour).
+- The eclipse depths are fractions of the total light of the system.
+- The parallax can be fitted from positions.csv.
+
+QUESTIONS
+1. Does the bright star move with the 5.975-day period? Give the amplitude and its error.
+2. Fit velocities and positions together. Give period, eccentricity, inclination, time of
+   closest approach and orbit size, separately from positions and from velocities. What is
+   the mass of the unseen companion?
+3. Which object is being eclipsed: the bright star, or something else? What are the
+   eclipsing bodies likely to be? State how sure you are and why.
+4. For each cycle with both eclipses, compute the gap (time of A minus time of B). How does
+   it change, in minutes, between the four groups of cycles 0-3, 123-126, 420-440, 460-490?
+5. What is the smallest possible angle between the two orbits (the 5.975-day one, which must
+   be seen nearly edge-on, and the long one)?
+6. Build a physical model of all the data: gravity between three bodies, light-travel time,
+   relativity, and tides in the close pair (apsidal constant k2 = 0.14; for low-mass stars
+   radius in solar units is about 0.95*mass + 0.03, to 10%). Try many starting orientations.
+   Before trusting it, repeat your final solution with a much smaller time step, and report
+   by how many minutes the eclipse times change.
+   Then answer: (a) does it fit, and what is chi-square? (b) how many minutes of the change
+   in the gap from cycles 123-126 to 460-490 come from the close pair's own orbit turning,
+   and how many from the pull of the third body? (c) which angles between the orbits fit?
+   (d) what if you leave out light-travel time, or the third body's pull, and refit?
+7. Predict the gap, relative to cycles 123-126, from day 4400 to day 5000. When does the most
+   extreme change happen, and how large is it?
+
+If you cannot complete question 6 or 7 with real code, stop there and say so. Do not estimate.
+Finish with a short table: question, your answer, error, and confidence (high, medium, low).

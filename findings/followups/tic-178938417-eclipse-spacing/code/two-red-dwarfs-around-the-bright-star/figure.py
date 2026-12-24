@@ -54,9 +54,9 @@ c.set(xlabel="Year", ylabel="Early or late (min)", xlim=(2018.5, 2027.2), ylim=(
 
 # d: tilt
 m = ax[1, 1]; sol = Q["solutions"]; ti, ch = np.array([z["tilt_deg"] for z in sol]), np.array([z["chi2"] for z in sol]) - sol[0]["chi2"]
-m.axvspan(0, 39, color="#E5E5E5", lw=0); m.axvspan(141, 180, color="#E5E5E5", lw=0); m.vlines(ti, 0, ch, color="#B8B8B8", lw=1); m.plot(ti[1:], ch[1:], "o", color=GREY, ms=5); m.plot(ti[0], 0, "o", color=BLUE, ms=7)
+m.axvspan(0, 38, color="#E5E5E5", lw=0); m.axvspan(142, 180, color="#E5E5E5", lw=0); m.vlines(ti, 0, ch, color="#B8B8B8", lw=1); m.plot(ti[1:], ch[1:], "o", color=GREY, ms=5); m.plot(ti[0], 0, "o", color=BLUE, ms=7)
 m.text(ti[0] + 6, -2.1, "best fit, %.0f°" % ti[0], color=BLUE); m.text(19.5, 14, "no eclipses\npossible", ha="center", color=GREY, fontsize=7); m.text(160.5, 14, "no eclipses\npossible", ha="center", color=GREY, fontsize=7)
-m.set(xlabel="Tilt between the two orbits (degrees)", ylabel="Worse fit than the best (Δχ²)", xlim=(0, 180), ylim=(-3.5, 26), xticks=range(0, 181, 30), title="The orbits are strongly tilted, by 39° or more")
+m.set(xlabel="Tilt between the two orbits (degrees)", ylabel="Worse fit than the best (Δχ²)", xlim=(0, 180), ylim=(-3.5, 26), xticks=range(0, 181, 30), title="The orbits are strongly tilted, by 38° or more")
 for q, l in zip(ax.flat, "abcd"): q.text(-.13, 1.05, l, transform=q.transAxes, fontweight="bold", fontsize=10)
 if __name__ == "__main__":
     out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "..", "assets", os.path.basename(HERE), "figure.webp")

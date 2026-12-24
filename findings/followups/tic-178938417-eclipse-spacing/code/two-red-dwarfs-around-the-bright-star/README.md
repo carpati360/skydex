@@ -11,3 +11,4 @@ Run from a clone of the Skydex repository (needs gcc, numpy, scipy, matplotlib; 
 - Eclipses are re-measured from the parent's `windows.csv`; TESS files themselves were not reachable from our workspace.
 - Accuracy: the step is proportional to the pair's separation, and audit.py stops if cutting it by a factor of 2.5 changes any eclipse time by over 0.05 min. An earlier version with a fixed step drifted by many minutes; check.py caught it.
 - In results.json, `repeat` is a second chain of the same solution, and each value is [median, 16%, 84%].
+- `blind-test/`: anonymised data and the prompt given to other AI models. Positions are averaged per transit; times use the same zero point (BJD - 2457000).

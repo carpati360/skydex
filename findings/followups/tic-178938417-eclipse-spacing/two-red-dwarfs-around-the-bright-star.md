@@ -33,6 +33,14 @@ reproduce:
       label: Gaia DR4 epoch velocities
     - path: findings/followups/tic-178938417-eclipse-spacing/code/two-red-dwarfs-around-the-bright-star/data/ast.csv
       label: Gaia DR4 epoch positions
+    - path: findings/followups/tic-178938417-eclipse-spacing/code/two-red-dwarfs-around-the-bright-star/blind-test/PROMPT.txt
+      label: The blind test given to other AI models
+    - path: findings/followups/tic-178938417-eclipse-spacing/code/two-red-dwarfs-around-the-bright-star/blind-test/velocities.csv
+      label: Blind test, velocities
+    - path: findings/followups/tic-178938417-eclipse-spacing/code/two-red-dwarfs-around-the-bright-star/blind-test/positions.csv
+      label: Blind test, positions averaged per transit
+    - path: findings/followups/tic-178938417-eclipse-spacing/code/two-red-dwarfs-around-the-bright-star/blind-test/eclipses.csv
+      label: Blind test, eclipse times, widths and depths
   data_inputs: "Gaia DR4 EPOCH_PARAMETERS_RVS_SINGLE, EPOCH_ASTROMETRY, nss_two_body_orbit, nss_masses and gaia_source for 4894801780022148608; the parent's windows.csv and raw.csv (TESS sectors 5, 32, 98, 106-109)"
 images:
   figure: findings/followups/tic-178938417-eclipse-spacing/assets/two-red-dwarfs-around-the-bright-star/figure.webp
@@ -50,7 +58,9 @@ evidence:
   - label: Cause of the +23 min since 2020
     value: "16-20 min from the pair's own orbit turning (tides, relativity), 3-5 min from the bright star, over the four allowed tilts"
   - label: Tilt between the orbits
-    value: "at least 39 deg; best fit 55 deg; 70, 115 and 89 deg are worse by 9, 11 and 20 in chi2"
+    value: "at least about 38 deg; best fit 55 deg; 70, 115 and 89 deg are worse by 9, 11 and 20 in chi2"
+  - label: Blind check
+    value: "Another AI model, given anonymised data, wrote its own code: chi2 367, tilts 55, 70 and 113 deg, +18.8 min from the pair and +3.3 min from the bright star, drop of 40 min"
   - label: Test
     value: "Closest approach 2028-01-06 (± 2 d): the gap should fall by 22-43 min over the preceding months, then recover"
 ---
@@ -67,18 +77,26 @@ evidence:
 - **The eclipsing object is that companion: two red dwarfs, 0.48 ± 0.02 Msun together.** The eclipse times follow Gaia's orbit. Without the changing light-travel time of that orbit, chi2 rises from 355 to 2,562.
 - **Known physics explains the changing gap.** The model has three-body gravity, relativity, and tides computed from the stars' sizes. It fits all 38 eclipses, and 13 more that we left out agree within 1.7 min.
 - **Most of the growth since 2020 is the pair's own orbit slowly turning** (16-20 of 23 min). The bright star adds 3-5 min, and explains why the gap first shrank by 8 min from 2018 to 2020: the pair had just passed close to it.
-- **The two orbits are tilted by at least 39°.** The pair is seen edge-on, the outer orbit is not. The best tilt is 55°.
+- **The two orbits are tilted by at least about 38°.** The pair is seen nearly edge-on (within 1.6°, or one kind of eclipse would stop), the outer orbit is not. The best tilt is 55°.
 - **Outer period 3,464 ± 2 days** in the joint fit, 2.3 sigma below Gaia's own value and longer than the 2,744-day candidate in Dominic Oddo's atlas.
 
-**Prediction.** The pair passes closest to the bright star, at about 1.6 au, on 2028-01-06 ± 2 days. The gap should peak in mid-2027 and then fall by 43 min (tilt 55°), 28 min (70°), 34 min (115°) or 22 min (89°) by December 2027 or January 2028. Timing one long and one short eclipse in mid-2027 and again around New Year 2028 would test the model and pick the tilt. Predicted times for each case are in `forecast.csv`.
+**Prediction.** The pair passes closest to the bright star, at about 1.6 au, on 2028-01-06 ± 2 days. The gap should peak in mid-2027 and then fall by about 40 min (tilt 55°; best fit 43), 28 min (70°), 34 min (115°) or 22 min (89°) by December 2027 or January 2028. Timing one long and one short eclipse in mid-2027 and again around New Year 2028 would test the model and pick the tilt. Predicted times for each case are in `forecast.csv`.
 
 **Caveats**
 - **The tilt is not settled.** Four values fit; the preference for 55° rests on 9 in chi2.
-- **The bright star's mass is partly assumed** (0.87 ± 0.05 Msun). Without that, the timings prefer 1.26 ± 0.09, too heavy for its brightness and colour (chi2 better by 13). Something small may be missing, such as misaligned spins or starspots. The masses may be off by more than the quoted errors.
+- **The bright star's mass is partly assumed** (0.87 ± 0.05 Msun). Without that, the timings prefer 1.26 ± 0.09, too heavy for its brightness and colour (chi2 better by 13). Something small may be missing, such as misaligned spins or starspots. The full fit pulls the bright star to 0.98 Msun, 2.2 sigma above our input. A safer range for the pair is 0.46-0.51 Msun.
 - **Tides are calculated, not detected.** A fit without them is as good (354.8), but needs e = 0.86 instead of 0.67 ± 0.02. At that shape real stars would raise strong tides, so we set it aside.
-- **The masses and sizes of the two red dwarfs separately are not measured.**
+- **We cannot say which red dwarf is which.** The fit makes the smaller one brighter for its size, which is unexpected. Their separate masses and sizes are not measured.
 - A fit without the 2026 eclipses agrees with them, but its error on the gap (± 10-13 min) makes that a weak test.
 - We could not download the TESS files themselves and relied on the parent's published windows and times.
 - An early version of our integrator drifted by many minutes. The independent check caught it; the final codes agree to 0.012 min.
 
+**Blind check (24 December 2026).** We gave two other AI models the measurements without the star's name or our results, and asked them not to search the web.
+- One completed every step with its own three-body code. It found the same companion (0.463 ± 0.019 Msun), tilts of 55°, 70° and 113°, and 18.8 + 3.3 min for the two causes of the gap change. Its forecast peaks at +31 min in July 2027 and falls to -9 min at the end of December 2027. Without the bright star's pull its chi2 rises from 367 to 863, and without light-travel time to 3,055.
+- The other agreed on the orbit, the companion, the gap change and which object is eclipsed. It did not finish the three-body part.
+- Both used the same measurements and three of our assumptions (bright-star mass, tidal constant, red-dwarf sizes), so this checks the calculations, not those inputs.
+
 **Credit.** Changing spacing and eclipse data: Wentao Li (@VictorLiwentao). Eclipses first described by Battley, Pollacco & Armstrong (2020, doi:10.1093/mnras/staa1626), who place the star in the AB Doradus group (about 150 Myr). Earlier outer-orbit candidate: Dominic Oddo, gaia-tess-eb-atlas. Data: ESA Gaia DPAC, NASA TESS. Analysis carried out with Claude (Anthropic) as the analysis agent.
+
+## Corrections
+- 2026-12-24: The smallest possible tilt is now "about 38°", not 39°. The old value assumed a pair seen exactly edge-on; one of the blind checks pointed this out. Figure panel d is updated. We also added the blind checks, two caveats on the masses, and the typical (40 min) as well as the best-fit (43 min) forecast drop. The main results are unchanged.
