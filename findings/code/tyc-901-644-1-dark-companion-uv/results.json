@@ -71,22 +71,22 @@
   "M_G_system": 6.952,
   "M2_min_drawn": 0.868,
   "single_star_light_share": [
-   0.7839,
-   0.7839
+   3.628,
+   3.628
   ],
   "equal_pair_light_share": [
-   0.217,
-   0.2787,
-   0.3226,
-   0.3694
+   0.2772,
+   0.3864,
+   0.4762,
+   0.5858
   ],
   "fraction_of_draws_pair_allowed": 0.0,
-  "max_M_dwarf_2sigma": 0.208,
-  "min_WD_mass_2sigma": 0.856,
-  "max_M_dwarf_3sigma": 0.267,
-  "min_WD_mass_3sigma": 0.796,
-  "max_M_dwarf_physical95": 0.228,
-  "min_WD_mass_physical95": 0.836
+  "max_M_dwarf_2sigma": 0.207,
+  "min_WD_mass_2sigma": 0.857,
+  "max_M_dwarf_3sigma": 0.264,
+  "min_WD_mass_3sigma": 0.8,
+  "max_M_dwarf_physical95": 0.227,
+  "min_WD_mass_physical95": 0.837
  },
  "fixed_MKs": {
   "n": 4024,
@@ -198,7 +198,7 @@
    "teff": 9460,
    "chi2": 127.7,
    "FUV_minus_NUV_model": 2.88,
-   "G_share_percent": 2.76,
+   "G_share_percent": 2.84,
    "cooling_age_Myr": 72
   },
   {
@@ -206,7 +206,7 @@
    "teff": 10280,
    "chi2": 15.1,
    "FUV_minus_NUV_model": 2.11,
-   "G_share_percent": 2.04,
+   "G_share_percent": 2.08,
    "cooling_age_Myr": 256
   },
   {
@@ -214,7 +214,7 @@
    "teff": 10810,
    "chi2": 0.8,
    "FUV_minus_NUV_model": 1.65,
-   "G_share_percent": 1.66,
+   "G_share_percent": 1.69,
    "cooling_age_Myr": 311
   },
   {
@@ -222,7 +222,7 @@
    "teff": 11290,
    "chi2": 19.9,
    "FUV_minus_NUV_model": 1.3,
-   "G_share_percent": 1.41,
+   "G_share_percent": 1.43,
    "cooling_age_Myr": 360
   },
   {
@@ -230,7 +230,7 @@
    "teff": 11780,
    "chi2": 54.4,
    "FUV_minus_NUV_model": 1.01,
-   "G_share_percent": 1.22,
+   "G_share_percent": 1.24,
    "cooling_age_Myr": 408
   },
   {
@@ -238,7 +238,7 @@
    "teff": 12280,
    "chi2": 102.4,
    "FUV_minus_NUV_model": 0.75,
-   "G_share_percent": 1.06,
+   "G_share_percent": 1.07,
    "cooling_age_Myr": 460
   },
   {
@@ -246,7 +246,7 @@
    "teff": 12900,
    "chi2": 160.6,
    "FUV_minus_NUV_model": 0.47,
-   "G_share_percent": 0.92,
+   "G_share_percent": 0.93,
    "cooling_age_Myr": 508
   },
   {
@@ -254,7 +254,7 @@
    "teff": 13750,
    "chi2": 229.6,
    "FUV_minus_NUV_model": 0.18,
-   "G_share_percent": 0.8,
+   "G_share_percent": 0.81,
    "cooling_age_Myr": 551
   },
   {
@@ -270,7 +270,7 @@
    "teff": 16190,
    "chi2": 320.8,
    "FUV_minus_NUV_model": -0.15,
-   "G_share_percent": 0.59,
+   "G_share_percent": 0.6,
    "cooling_age_Myr": 633
   },
   {
@@ -278,7 +278,7 @@
    "teff": 18180,
    "chi2": 360.3,
    "FUV_minus_NUV_model": -0.27,
-   "G_share_percent": 0.48,
+   "G_share_percent": 0.49,
    "cooling_age_Myr": 765
   },
   {
@@ -296,7 +296,7 @@
    "teff": 9750,
    "chi2": 3.3,
    "FUV_minus_NUV_model": 1.92,
-   "G_share_percent": 2.38,
+   "G_share_percent": 2.44,
    "cooling_age_Myr": 83
   },
   {
@@ -304,7 +304,7 @@
    "teff": 10570,
    "chi2": 1.0,
    "FUV_minus_NUV_model": 1.63,
-   "G_share_percent": 1.8,
+   "G_share_percent": 1.83,
    "cooling_age_Myr": 261
   },
   {
@@ -312,7 +312,7 @@
    "teff": 11150,
    "chi2": 7.0,
    "FUV_minus_NUV_model": 1.46,
-   "G_share_percent": 1.51,
+   "G_share_percent": 1.53,
    "cooling_age_Myr": 306
   },
   {
@@ -320,7 +320,7 @@
    "teff": 11690,
    "chi2": 15.5,
    "FUV_minus_NUV_model": 1.32,
-   "G_share_percent": 1.31,
+   "G_share_percent": 1.33,
    "cooling_age_Myr": 350
   },
   {
@@ -328,7 +328,7 @@
    "teff": 12200,
    "chi2": 25.7,
    "FUV_minus_NUV_model": 1.2,
-   "G_share_percent": 1.16,
+   "G_share_percent": 1.17,
    "cooling_age_Myr": 398
   },
   {
@@ -336,7 +336,7 @@
    "teff": 12760,
    "chi2": 37.9,
    "FUV_minus_NUV_model": 1.09,
-   "G_share_percent": 1.03,
+   "G_share_percent": 1.04,
    "cooling_age_Myr": 451
   },
   {
@@ -344,7 +344,7 @@
    "teff": 13380,
    "chi2": 52.3,
    "FUV_minus_NUV_model": 0.97,
-   "G_share_percent": 0.91,
+   "G_share_percent": 0.92,
    "cooling_age_Myr": 505
   },
   {
@@ -397,7 +397,7 @@
     "chi2": 0.0,
     "teff1": 8720,
     "teff2": 11670,
-    "G_share_percent": 1.99
+    "G_share_percent": 2.03
    },
    {
     "m1": 0.32,
@@ -405,7 +405,7 @@
     "chi2": 0.0,
     "teff1": 8760,
     "teff2": 11610,
-    "G_share_percent": 1.96
+    "G_share_percent": 2.0
    },
    {
     "m1": 0.34,
@@ -413,7 +413,7 @@
     "chi2": 0.0,
     "teff1": 8800,
     "teff2": 11550,
-    "G_share_percent": 1.94
+    "G_share_percent": 1.98
    },
    {
     "m1": 0.36,
@@ -421,7 +421,7 @@
     "chi2": 0.0,
     "teff1": 8820,
     "teff2": 11500,
-    "G_share_percent": 1.92
+    "G_share_percent": 1.95
    },
    {
     "m1": 0.38,
@@ -429,7 +429,7 @@
     "chi2": 0.0,
     "teff1": 8840,
     "teff2": 11460,
-    "G_share_percent": 1.89
+    "G_share_percent": 1.93
    },
    {
     "m1": 0.4,
@@ -437,7 +437,7 @@
     "chi2": 0.0,
     "teff1": 8860,
     "teff2": 11410,
-    "G_share_percent": 1.87
+    "G_share_percent": 1.91
    },
    {
     "m1": 0.42,
@@ -445,7 +445,7 @@
     "chi2": 0.0,
     "teff1": 10820,
     "teff2": 7690,
-    "G_share_percent": 1.89
+    "G_share_percent": 1.92
    },
    {
     "m1": 0.44,
@@ -453,7 +453,7 @@
     "chi2": 0.0,
     "teff1": 8840,
     "teff2": 11320,
-    "G_share_percent": 1.85
+    "G_share_percent": 1.89
    },
    {
     "m1": 0.46,
@@ -461,7 +461,7 @@
     "chi2": 0.0,
     "teff1": 10920,
     "teff2": 8200,
-    "G_share_percent": 1.87
+    "G_share_percent": 1.9
    },
    {
     "m1": 0.48,
@@ -469,7 +469,7 @@
     "chi2": 0.0,
     "teff1": 8800,
     "teff2": 11230,
-    "G_share_percent": 1.84
+    "G_share_percent": 1.88
    },
    {
     "m1": 0.5,
@@ -477,7 +477,7 @@
     "chi2": 0.0,
     "teff1": 8760,
     "teff2": 11180,
-    "G_share_percent": 1.84
+    "G_share_percent": 1.88
    },
    {
     "m1": 0.52,
@@ -485,11 +485,11 @@
     "chi2": 0.0,
     "teff1": 8680,
     "teff2": 11130,
-    "G_share_percent": 1.84
+    "G_share_percent": 1.88
    }
   ],
-  "fraction_of_light_share_draws_at_or_above_lowest_pair_share": 0.0098,
-  "same_among_draws_with_beta_nonnegative": 0.0557
+  "fraction_of_light_share_draws_at_or_above_lowest_pair_share": 0.009,
+  "same_among_draws_with_beta_nonnegative": 0.0511
  },
  "heavy_WD_plus_active_dwarf": [
   {

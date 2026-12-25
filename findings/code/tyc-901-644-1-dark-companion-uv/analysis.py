@@ -121,7 +121,7 @@ MAMA = [(0.88, 5.553), (0.86, 5.65), (0.82, 5.83), (0.78, 6.20), (0.73, 6.53), (
 mm = np.array([m for m, _ in MAMA])[::-1]; mg = np.array([g for _, g in MAMA])[::-1]
 MG_of = lambda m: np.interp(np.log10(m), np.log10(mm), mg)          # flat (brightest K0V value) above 0.88 Msun: a lower bound on light
 f1 = 1.0                                                             # flux of the whole system, scaled to M_G_obs
-share = lambda fl: fl / (f1 + fl)
+share = lambda fl: fl / f1                                          # share of the observed total, which includes the companion; above 1 = brighter than the whole system
 fl_single = 10 ** (-0.4 * (MG_of(np.clip(M2, 0.102, 0.88)) - MG_obs))
 fl_pair = 2 * 10 ** (-0.4 * (MG_of(np.clip(M2 / 2, 0.102, 0.88)) - MG_obs))
 R["ordinary_companions"] = {"M_G_system": round(MG_obs, 3), "M2_min_drawn": round(float(M2.min()), 3),
@@ -226,7 +226,7 @@ def fit_single(kind):
         i = int(np.argmin(chi))
         gshare = 10 ** (-0.4 * (Gm[i] + dmod - G))
         res.append({"mass": m, "teff": int(round(TG[i], -1)), "chi2": round(float(chi[i]), 1), "FUV_minus_NUV_model": round(float(Fm[i] - Nm[i]), 2),
-                    "G_share_percent": round(100 * gshare / (1 + gshare), 2), "cooling_age_Myr": round(float(Am[i]) / 1e6)})
+                    "G_share_percent": round(100 * gshare, 2), "cooling_age_Myr": round(float(Am[i]) / 1e6)})
     return res
 
 
@@ -234,6 +234,7 @@ R["single_DA"] = fit_single("da")
 R["single_DB"] = fit_single("db")
 
 # two DA white dwarfs whose masses add up to the orbit's median companion mass
+# (mass and light share are correlated in the orbit, so joint_test.py, not this fixed mass, tests whether a pair is allowed)
 DA = models("da"); dam = sorted(DA)
 grids = {m: on_grid(DA[m]) for m in dam}
 
@@ -254,7 +255,7 @@ for ma in np.round(np.arange(0.30, Mtot / 2 + 1e-9, 0.02), 2):
         chi = ((Nt - MN) / sN) ** 2 + ((Ft - MF) / sF) ** 2; kx = int(np.argmin(chi))
         if best is None or chi[kx] < best[0]:
             gs = fl(-2.5 * np.log10(fl(G1[j]) + fl(G2[kx])) + dmod - G)
-            best = (float(chi[kx]), TG[j], TG[kx], 100 * gs / (1 + gs))
+            best = (float(chi[kx]), TG[j], TG[kx], 100 * gs)
     dbl.append({"m1": float(ma), "m2": round(Mtot - ma, 2), "chi2": round(best[0], 2), "teff1": int(round(best[1], -1)),
                 "teff2": int(round(best[2], -1)), "G_share_percent": round(best[3], 2)})
 lowest = min(r["G_share_percent"] for r in dbl) / 100

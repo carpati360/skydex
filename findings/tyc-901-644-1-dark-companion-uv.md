@@ -2,7 +2,7 @@
 id: tyc-901-644-1-dark-companion-uv
 name: TYC 901-644-1
 short_description: A nearby orange dwarf orbits an unseen Sun-mass companion whose UV glow fits no single white dwarf
-claim: TYC 901-644-1 (Gaia DR4 3722651565094601600), a K dwarf 78 pc away, has an unseen companion of 1.06 (16-84%, 1.02-1.11) Msun on a 4.81-year, e = 0.77 orbit (Gaia DR4 AstroSpectroSB1, confirmed with the epoch velocities). The companion's share of the G-band light is consistent with zero (95% upper limit 1.9%), which rules out one or two ordinary stars. The system's GALEX ultraviolet excess, already listed by Nayak et al. (2023) as a white-dwarf candidate with a failed fit, cannot come from a single white dwarf of this mass; one hydrogen or helium white dwarf fits the two UV bands only below 0.5 Msun. Two white dwarfs, or a heavy white dwarf beside an unusually UV-bright K dwarf, remain possible.
+claim: TYC 901-644-1 (Gaia DR4 3722651565094601600), a K dwarf 78 pc away, has an unseen companion of 1.06 (16-84%, 1.02-1.11) Msun on a 4.81-year, e = 0.77 orbit (Gaia DR4 AstroSpectroSB1, confirmed with the epoch velocities). The companion's share of the G-band light is consistent with zero (95% upper limit 1.9%), which rules out one or two ordinary stars. The system's GALEX ultraviolet excess, already listed by Nayak et al. (2023) as a white-dwarf candidate with a failed fit, cannot come from a single white dwarf of this mass; one hydrogen or helium white dwarf fits the two UV bands only below 0.5 Msun. Two white dwarfs remain possible if they total about 1.13-1.18 Msun, as does a heavy white dwarf beside an unusually UV-bright K dwarf.
 claim_type: new discovery
 kind: dark-companion
 uat:
@@ -40,7 +40,7 @@ summary_rows:
   dim: for a K dwarf of 0.628 Msun (Mann et al. 2019, from M_Ks)
 - label: Companion light
   value: consistent with zero (95% upper limit 1.9% of G)
-  dim: one ordinary star would give 78% or more, an equal pair 32%
+  dim: one ordinary star would outshine the whole system, an equal pair would give 48%
 - label: Ultraviolet
   value: near-UV 15.6x the usual for this colour
   dim: FUV - NUV = 1.75; 2 of 554 same-colour stars are as bright in far-UV
@@ -49,7 +49,7 @@ summary_rows:
   dim: hydrogen models; helium models chi2 = 70-240
 - label: Next closest approach
   value: 2029-01-16 ± 4 d
-  dim: then 2033-11-09; velocity swings by 40 km/s within weeks
+  dim: then 2033-11-09; velocity changes by 40 km/s over about four months, 29 of them within six weeks
 viewer_data:
   plot:
     mode: phase
@@ -194,6 +194,10 @@ reproduce:
     label: Draws the figure
   - path: findings/code/tyc-901-644-1-dark-companion-uv/results.json
     label: Output of analysis.py
+  - path: findings/code/tyc-901-644-1-dark-companion-uv/joint_test.py
+    label: Tests mass and light together, on the published orbit and on the epoch data
+  - path: findings/code/tyc-901-644-1-dark-companion-uv/joint_results.json
+    label: Output of joint_test.py
   - path: findings/code/tyc-901-644-1-dark-companion-uv/star.csv
     label: The star in Gaia DR4/DR3, 2MASS and GALEX
   - path: findings/code/tyc-901-644-1-dark-companion-uv/orbit_dr4.csv
@@ -243,7 +247,7 @@ TYC 901-644-1 (Gaia DR4 3722651565094601600) is a K dwarf of magnitude G = 11.4 
 ## Evidence
 **1. The orbit is real and the companion is dark.** Fitting only the systemic velocity and the semi-amplitude to the 31 Gaia DR4 velocities, with the orbit shape fixed to the astrometric solution, gives K = 19.91 ± 0.54 km/s (chi2 = 25.9 for 29 degrees of freedom). If the companion gives no light, the astrometric orbit predicts 20.30 km/s. The orbit measured from positions and the one measured from velocities agree.
 
-**2. Not ordinary stars.** In 200,000 draws from the full 14-parameter covariance of the Gaia solution, the companion gives -1.2% of the G light (median; 16-84%, -2.6% to +0.1%). Requiring the share to be zero or more, its 95% upper limit is 1.9%. One main-sequence star of 0.87 Msun or more (every draw) would give at least 78%. Two equal stars, each half the mass, would give 32% (28-37%); no draw allows that. A white dwarf with an M-dwarf partner would need the M dwarf below 0.23 Msun (95%), so the white dwarf above about 0.84 Msun.
+**2. Not ordinary stars.** In 200,000 draws from the full 14-parameter covariance of the Gaia solution, the companion gives -1.2% of the G light (median; 16-84%, -2.6% to +0.1%). Requiring the share to be zero or more, its 95% upper limit is 1.9%. One main-sequence star of 0.87 Msun or more (every draw) would be at least 3.6 times brighter than the whole system. Two equal stars, each half the mass, would give 48% (39-59%) of the light; no draw allows that. A white dwarf with an M-dwarf partner would need the M dwarf below 0.23 Msun (95%), so the white dwarf above about 0.84 Msun.
 
 **3. The distance is secure.** The orbit alone, through the ratio of the astrometric and velocity sizes, gives a parallax of 13.06 (12.79-13.34) mas, against 12.80 mas from Gaia (bias-corrected).
 
@@ -275,11 +279,12 @@ TYC 901-644-1 (Gaia DR4 3722651565094601600) is a K dwarf of magnitude G = 11.4 
 ## Inferred
 - **The companion is probably made of one or more white dwarfs.** It is about as heavy as the Sun, dark in visible light and bright in ultraviolet.
 - **But not a single white dwarf of that mass.** A white dwarf of 1 Msun is small, so to give this much near-UV it would have to be hot, and then its far-UV would be much brighter than seen.
-- **Two white dwarfs** of about 8,800 K and 11,300 K, adding up to 1.06 Msun (any split from 0.30 + 0.76 to 0.52 + 0.54), fit the two bands. They would give 1.84-1.99% of the G light, right at the 95% limit of 1.9% (5.6% of the physically allowed draws reach 1.84%), so this reading is possible but sits at the edge.
+- **Two white dwarfs remain possible, if they are heavier than our central value.** They fit the two ultraviolet bands for every mass split we tried, and would give 1.8-1.9% of the G light. In this orbit the mass and the light share are tightly linked (correlation 0.96), so they must be tested together, as Tharindu Jayasinghe pointed out. Two equal white dwarfs then fit best at a total of 1.17 Msun with the published orbit (cost 5.3 in chi2, against 0.9 for no light) and at 1.13 Msun with the Gaia epoch data themselves (1.9 against 0.2). That is about 1.3-2 sigma worse than a companion with no light: slightly disfavoured, not excluded.
 - **A heavy white dwarf (1.0-1.1 Msun, about 12,500-12,900 K) could give the far-UV** if the K dwarf itself made the rest of the near-UV. That needs NUV - G of 5.6-5.7 from the K dwarf, which 5 of 554 neighbours reach; its normal activity index argues against it.
 
 ## Confidence
-- **Dark companion of about 1.06 Msun:** high. Positions and velocities agree, and ordinary stars are excluded at every draw.
+- **Dark companion of about 1.06 Msun:** high. Positions and velocities agree, and ordinary stars are excluded at every draw. If the light share is required to be zero or more, the median mass becomes 1.13 (1.11-1.16) Msun.
+- **Checked by another author:** Tharindu Jayasinghe refitted the Gaia epoch positions and spectra ([follow-up](https://skydex.org/tyc-901-644-1-dark-companion-uv#followup-joint-mass-light-and-rvs-forecast)) and confirms the orbit and the heavy unseen companion.
 - **Ultraviolet from the system:** high. It is the only GALEX source within 14 arcsec, and the nearest other Gaia source (G = 20.2, 14 arcsec) is far too faint.
 - **Checked independently:** another AI model, working blind from the catalogue numbers and the GALEX images, got the same K-dwarf mass (0.628 Msun), companion mass (1.064 ± 0.044 Msun), light share (-1.2 ± 1.6%), orbit parallax (13.06 ± 0.32 mas), periastron dates, and the same white-dwarf result (one hydrogen white dwarf fits only at 0.39 Msun; at 1.0-1.1 Msun the models are 1.8 mag too bright in far-UV).
 - **What the companion is:** open. The single-white-dwarf test uses two broad-band points and model colours, and the K dwarf's own far-UV is only bounded (we subtract half of the brightest far-UV seen among ordinary-coloured neighbours, plus or minus half).
@@ -292,11 +297,13 @@ TYC 901-644-1 (Gaia DR4 3722651565094601600) is a K dwarf of magnitude G = 11.4 
 
 ## Open questions
 - What is the hot companion? An ultraviolet spectrum, or new near- and far-UV photometry taken at the same time, would separate one, two or more white dwarfs.
-- Optical velocities around the next closest approach (January 2029), when the velocity changes by about 40 km/s within weeks, would refine the masses.
+- Optical velocities around the next closest approach (January 2029) would refine the masses. The velocity falls by about 40 km/s in four months (early December 2028 to late March 2029), 29 of them within six weeks. The follow-up by Tharindu Jayasinghe gives a daily forecast.
 - Why is the K dwarf so compact for its brightness? A high-resolution spectrum would test its metallicity and activity.
 
 ## Reproduce
-`python3 findings/code/tyc-901-644-1-dark-companion-uv/analysis.py` (numpy; about 10 s) recomputes every number above from the attached tables and writes `results.json`. `fetch.py` downloads all tables again (about 5 minutes); a fresh download and rerun gave the same results. `figure.py` draws the figure.
+`python3 findings/code/tyc-901-644-1-dark-companion-uv/analysis.py` (numpy; about 10 s) recomputes the numbers above from the attached tables and writes `results.json`; `joint_test.py` (numpy, scipy; about 20 s) does the joint test of mass and light, and the velocity change. `fetch.py` downloads all tables again (about 5 minutes); a fresh download and rerun gave the same results. `figure.py` draws the figure.
 
 ## Corrections
-None yet.
+- 2026-12-24: **Two-white-dwarf test corrected, thanks to Tharindu Jayasinghe (@tjayasinghe, PR #2872).** We had compared a pair held at 1.06 Msun with a light limit averaged over all masses, and wrote that 5.6% of draws reach the pair's light. Mass and light are linked, so that number was not meaningful and is removed. Our own code reproduces his result (1.17 Msun, chi2 cost 5.3; 65.9 if held at 1.063), and a direct fit to the Gaia epoch data gives 1.13 Msun.
+- 2026-12-24: **Light shares corrected.** We had divided by the K dwarf's light instead of the observed total. One ordinary star: 78% became "brighter than the whole system"; an equal pair of ordinary stars: 32% became 48%; two white dwarfs at 1.06 Msun: 1.84-1.99% became 1.88-2.03%. Ordinary stars are excluded even more clearly.
+- 2026-12-24: **Velocity change corrected.** The 40 km/s change takes about four months, not "weeks".

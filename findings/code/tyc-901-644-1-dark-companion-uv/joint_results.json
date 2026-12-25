@@ -1,0 +1,178 @@
+{
+ "draws": {
+  "mass": [
+   1.064,
+   1.017,
+   1.112
+  ],
+  "correlation_mass_light": 0.959,
+  "mass_if_light_not_negative": [
+   1.129,
+   1.108,
+   1.158
+  ],
+  "mass_for_light_1.8_to_2.0_percent": [
+   1.178,
+   1.163,
+   1.193
+  ]
+ },
+ "published_orbit": {
+  "no light": {
+   "cost": 0.85,
+   "mass": 1.107,
+   "light_percent": -0.0,
+   "K": 20.28,
+   "draws_there_relative_to_no_light": 1.0
+  },
+  "one white dwarf, far-UV only": {
+   "cost": 1.51,
+   "mass": 1.122,
+   "light_percent": 0.4,
+   "K": 20.4,
+   "draws_there_relative_to_no_light": 0.69
+  },
+  "two equal white dwarfs": {
+   "cost": 5.26,
+   "mass": 1.174,
+   "light_percent": 1.79,
+   "K": 20.83,
+   "draws_there_relative_to_no_light": 0.11
+  },
+  "0.40 Msun + the rest": {
+   "cost": 5.48,
+   "mass": 1.176,
+   "light_percent": 1.85,
+   "K": 20.85,
+   "draws_there_relative_to_no_light": 0.1
+  },
+  "two equal white dwarfs held at 1.063 Msun": {
+   "cost": 65.9
+  }
+ },
+ "epoch_data": {
+  "position floor 0.05 mas": {
+   "free light": {
+    "chi2": 195.3,
+    "points": 88,
+    "mass": [
+     1.069,
+     0.051
+    ],
+    "light_percent": [
+     -0.85,
+     1.78
+    ]
+   },
+   "no light": {
+    "delta_chi2": 0.23,
+    "mass": 1.092,
+    "light_percent": 0.0,
+    "K": 20.08
+   },
+   "one white dwarf, far-UV only": {
+    "delta_chi2": 0.52,
+    "mass": 1.104,
+    "light_percent": 0.42,
+    "K": 20.19
+   },
+   "two equal white dwarfs": {
+    "delta_chi2": 2.3,
+    "mass": 1.143,
+    "light_percent": 1.81,
+    "K": 20.57
+   },
+   "0.40 Msun + the rest": {
+    "delta_chi2": 2.4,
+    "mass": 1.145,
+    "light_percent": 1.87,
+    "K": 20.58
+   }
+  },
+  "position floor 0.10 mas": {
+   "free light": {
+    "chi2": 77.8,
+    "points": 88,
+    "mass": [
+     1.067,
+     0.051
+    ],
+    "light_percent": [
+     -0.75,
+     1.9
+    ]
+   },
+   "no light": {
+    "delta_chi2": 0.16,
+    "mass": 1.084,
+    "light_percent": 0.0,
+    "K": 19.93
+   },
+   "one white dwarf, far-UV only": {
+    "delta_chi2": 0.4,
+    "mass": 1.095,
+    "light_percent": 0.43,
+    "K": 20.02
+   },
+   "two equal white dwarfs": {
+    "delta_chi2": 1.89,
+    "mass": 1.129,
+    "light_percent": 1.83,
+    "K": 20.3
+   },
+   "0.40 Msun + the rest": {
+    "delta_chi2": 1.97,
+    "mass": 1.13,
+    "light_percent": 1.88,
+    "K": 20.31
+   }
+  },
+  "position floor 0.15 mas": {
+   "free light": {
+    "chi2": 49.9,
+    "points": 88,
+    "mass": [
+     1.064,
+     0.051
+    ],
+    "light_percent": [
+     -0.67,
+     2.06
+    ]
+   },
+   "no light": {
+    "delta_chi2": 0.11,
+    "mass": 1.078,
+    "light_percent": 0.0,
+    "K": 19.81
+   },
+   "one white dwarf, far-UV only": {
+    "delta_chi2": 0.3,
+    "mass": 1.087,
+    "light_percent": 0.44,
+    "K": 19.87
+   },
+   "two equal white dwarfs": {
+    "delta_chi2": 1.54,
+    "mass": 1.117,
+    "light_percent": 1.83,
+    "K": 20.05
+   },
+   "0.40 Msun + the rest": {
+    "delta_chi2": 1.62,
+    "mass": 1.119,
+    "light_percent": 1.9,
+    "K": 20.07
+   }
+  }
+ },
+ "velocity_swing": {
+  "max_kms": 33.7,
+  "max_day": -45.75,
+  "min_kms": -6.1,
+  "min_day": 68.5,
+  "change_kms": 39.8,
+  "days": 114.25,
+  "largest_change_in_42_days": 29.1
+ }
+}
