@@ -1,0 +1,126 @@
+{
+ "transits": 57,
+ "ccds": 500,
+ "extra_noise_mas": 0.0161,
+ "chi2_single": 184.7,
+ "best_circular_period_d": 952,
+ "gain": 136.7,
+ "shuffles_reaching_gain": 0,
+ "largest_shuffle_gain": 81.6,
+ "shuffles": 2000,
+ "chi2_orbit": 41.9,
+ "chi2_scan_harmonics_instead": 157.8,
+ "other_telescope_improvement": [
+  58.4,
+  90.0
+ ],
+ "rv_points": 69,
+ "rv_slope_ms_per_day": 0.485,
+ "rv_slope_err": 0.021,
+ "rv_chi2_with_slope": 67.1,
+ "rv_chi2_no_outer": 604.9,
+ "positions_only_16_50_84": {
+  "period_d": [
+   922.083,
+   952.067,
+   983.026
+  ],
+  "eccentricity": [
+   0.2,
+   0.45,
+   0.65
+  ],
+  "a0_uas": [
+   112.217,
+   124.804,
+   139.301
+  ],
+  "inclination_deg": [
+   100.012,
+   108.427,
+   118.35
+  ],
+  "mass_mjup": [
+   2.794,
+   3.109,
+   3.47
+  ]
+ },
+ "positions_and_velocities_16_50_84": {
+  "period_d": [
+   929.489,
+   952.067,
+   983.026
+  ],
+  "eccentricity": [
+   0.0,
+   0.05,
+   0.15
+  ],
+  "a0_uas": [
+   117.845,
+   126.402,
+   136.049
+  ],
+  "inclination_deg": [
+   95.365,
+   101.418,
+   108.064
+  ],
+  "mass_mjup": [
+   2.933,
+   3.137,
+   3.393
+  ]
+ },
+ "mass_mjup_16_50_84_by_host_mass": {
+  "Huang2020_MK_relation 0.671": {
+   "positions_only": [
+    2.794,
+    3.109,
+    3.47
+   ],
+   "positions_and_velocities": [
+    2.933,
+    3.137,
+    3.393
+   ]
+  },
+  "Huang2020_global_fit 0.684": {
+   "positions_only": [
+    2.83,
+    3.149,
+    3.514
+   ],
+   "positions_and_velocities": [
+    2.973,
+    3.179,
+    3.433
+   ]
+  },
+  "Borsato2024_photodynamical 0.745": {
+   "positions_only": [
+    3.0,
+    3.334,
+    3.716
+   ],
+   "positions_and_velocities": [
+    3.149,
+    3.361,
+    3.625
+   ]
+  }
+ },
+ "positions_only_predicted_abs_slope_16_50_84": [
+  0.142,
+  0.214,
+  0.33
+ ],
+ "share_of_positions_only_draws_fitting_velocities": 0.045,
+ "effective_joint_draws": 445,
+ "parent_listed_solutions_chi2_on_parent_data": {
+  "no_orbit": 149.3,
+  "toi1130_joint_map": 40.0,
+  "toi1130_astrom_only": 244.8
+ }
+}
